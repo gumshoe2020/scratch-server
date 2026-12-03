@@ -1,0 +1,64 @@
+name: Shipped coverage
+on:
+  schedule:
+    - cron: '7 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: shipped-coverage-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    outputs:
+      endpoint: ${{ steps.badge.outputs.endpoint }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31
+      - run: nix build .#coverage -L
+      - name: Generate shipped endpoint
+        id: badge
+        run: |
+          python3 scripts/shipped-badge.py result shipped.json
+          echo "endpoint=$(cat shipped.json)" >> "$GITHUB_OUTPUT"
+
+  publish:
+    needs: coverage
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Publish shipped.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ENDPOINT: ${{ needs.coverage.outputs.endpoint }}
+        run: |
+          set -euo pipefail
+          cd "$(mktemp -d)"
+          git init -q -b shipped-badge
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraHeader
+          export GIT_CONFIG_VALUE_0="Authorization: Basic $auth"
+          ref=refs/heads/shipped-badge
+          existing=$(git ls-remote --refs origin "$ref")
+          if [[ -n "$existing" ]]; then
+            git fetch --no-tags --depth=1 origin "$ref"
+            git reset --hard FETCH_HEAD
+          fi
+          printf '%s\n' "$ENDPOINT" | jq -ce 'select(.schemaVersion == 1 and .label == "shipped proven")' > shipped.json
+          git add -- shipped.json
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com \
+              commit -qm "Update shipped coverage badge"
+            git push origin "HEAD:$ref"
+          fi

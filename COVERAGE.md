@@ -6,6 +6,8 @@ roots in `verification/verify.sh`. Receipts are caller-supplied source-bound
 execution records, not authenticated attestations. Overlapping roots are unioned.
 Tests are syntactic references, not executed line coverage.
 
+The nightly shipped proven badge measures the proven share of security-relevant lines in scratch-server and its runtime dependencies, including bertie-tls, and has no ratchet.
+
 ## v1.12.4 adoption (from v1.9.0)
 
 CI now enforces the coverage ratchet (`enforce-ratchet: 'true'`). The ratchet

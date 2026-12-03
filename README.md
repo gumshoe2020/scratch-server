@@ -4,7 +4,7 @@
 [![proofs](https://github.com/gumshoe2020/scratch-server/actions/workflows/verify.yml/badge.svg)](https://github.com/gumshoe2020/scratch-server/actions/workflows/verify.yml)
 [![coverage](https://github.com/gumshoe2020/scratch-server/actions/workflows/coverage.yml/badge.svg)](https://github.com/gumshoe2020/scratch-server/actions/workflows/coverage.yml)
 [![proven](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/gumshoe2020/scratch-server/badges/proven.json)](COVERAGE.md)
-[![tested](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/gumshoe2020/scratch-server/badges/tested.json)](COVERAGE.md)
+[![shipped proven](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/gumshoe2020/scratch-server/shipped-badge/shipped.json)](COVERAGE.md)
 [![unverified](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/gumshoe2020/scratch-server/badges/unverified.json)](COVERAGE.md)
 [![proof-ratio](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/gumshoe2020/scratch-server/badges/proof-ratio.json)](COVERAGE.md)
 [![ratchet](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/gumshoe2020/scratch-server/badges/ratchet.json)](COVERAGE.md)
