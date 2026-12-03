@@ -1,0 +1,44 @@
+# Filtered excerpt of: nixrun.sh build .#coverage -L --print-out-paths (2026-12-02, after the fix); full log not kept (880 KB)
+warning: Git tree '/src' is dirty
+ * [new branch]      ci/fstar-cache              -> ci/fstar-cache
+ * [new branch]      ci/fstar-jobs               -> ci/fstar-jobs
+ * [new branch]      fix/fstar-writable-libs     -> fix/fstar-writable-libs
+  /nix/store/s88zw9y0lq6xkfh3nab37j8ax52ffv97-fstar-v2025.10.06-Linux-x86_64.drv
+building '/nix/store/s88zw9y0lq6xkfh3nab37j8ax52ffv97-fstar-v2025.10.06-Linux-x86_64.drv'...
+building '/nix/store/1nxhq3vvazzfw9bjprc3rchik4sabll7-coverage-totals-bertie-tls-1362c095cc88.drv'...
+coverage-totals-bertie-tls> Bertie_tls.Der.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Server.Server_db.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Server.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13api.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13cert.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13crypto.Algorithm_types.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13crypto.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13formats.Wire_types.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13formats.Handshake_data.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13formats.Handshake_type.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13formats.Rfc8446_spec.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13formats.Rfc8446_record_spec.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13formats.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13handshake.Rfc8446_handshake_spec.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13handshake.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13keyscheduler.Key_names.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13keyscheduler.Key_schedule.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13keyscheduler.Rfc8446_spec.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13keyscheduler.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13record.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13utils.Byte_types.fst: exit 0
+coverage-totals-bertie-tls> Bertie_tls.Tls13utils.fst: exit 0
+building '/nix/store/skp87m6k63cb1vz89pbvgrgcjrviai2s-scratch-server-coverage.drv'...
+scratch-server-coverage> | scratch_server::io_tests::stage16_classification_all_error_kinds | src/io_tests.rs:15 | 25 | test-code | unverified | none | n/a |
+scratch-server-coverage> | scratch_server::io_tests::stage16_port_unset_non_utf8_and_error | src/main.rs:129 | 19 | test-code | unverified | none | n/a |
+scratch-server-coverage> - /nix/store/av4bqk3wp1wggs2w5ffac51ncl0vp42q-cargo-vendor-dir/getrandom-0.3.4/src/error.rs:129 — unsafe — getrandom@0.3.4 — SECURITY-RELEVANT
+scratch-server-coverage> - /nix/store/av4bqk3wp1wggs2w5ffac51ncl0vp42q-cargo-vendor-dir/getrandom-0.3.4/src/error.rs:136 — unsafe — getrandom@0.3.4 — SECURITY-RELEVANT
+scratch-server-coverage> - /nix/store/av4bqk3wp1wggs2w5ffac51ncl0vp42q-cargo-vendor-dir/getrandom-0.4.3/src/error.rs:156 — unsafe — getrandom@0.4.3 — SECURITY-RELEVANT
+scratch-server-coverage> - /nix/store/av4bqk3wp1wggs2w5ffac51ncl0vp42q-cargo-vendor-dir/getrandom-0.4.3/src/error.rs:163 — unsafe — getrandom@0.4.3 — SECURITY-RELEVANT
+scratch-server-coverage> - /nix/store/av4bqk3wp1wggs2w5ffac51ncl0vp42q-cargo-vendor-dir/zerocopy-0.8.63/src/error.rs:263 — unsafe — zerocopy@0.8.63 — SECURITY-RELEVANT
+scratch-server-coverage> - /nix/store/av4bqk3wp1wggs2w5ffac51ncl0vp42q-cargo-vendor-dir/zerocopy-0.8.63/src/error.rs:365 — unsafe — zerocopy@0.8.63 — SECURITY-RELEVANT
+scratch-server-coverage> - /nix/store/av4bqk3wp1wggs2w5ffac51ncl0vp42q-cargo-vendor-dir/zerocopy-0.8.63/src/error.rs:377 — unsafe — zerocopy@0.8.63 — SECURITY-RELEVANT
+scratch-server-coverage> - /nix/store/av4bqk3wp1wggs2w5ffac51ncl0vp42q-cargo-vendor-dir/zerocopy-0.8.63/src/error.rs:658 — unsafe — zerocopy@0.8.63 — SECURITY-RELEVANT
+scratch-server-coverage> - /nix/store/av4bqk3wp1wggs2w5ffac51ncl0vp42q-cargo-vendor-dir/zerocopy-0.8.63/src/error.rs:797 — unsafe — zerocopy@0.8.63 — SECURITY-RELEVANT
+/nix/store/47fs37nawp4ljspw7g8ijxkkwh3gcxs1-scratch-server-coverage
+exit=0

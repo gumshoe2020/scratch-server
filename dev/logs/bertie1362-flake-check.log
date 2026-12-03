@@ -1,0 +1,1369 @@
+warning: Git tree '/src' is dirty
+evaluating flake...
+checking flake output 'checks'...
+checking derivation checks.aarch64-linux.proofs...
+derivation evaluated to /nix/store/q4rwad1knyrqnm7cmdjckbyy9ncbfdmg-verified-boundary-proofs.drv
+checking derivation checks.aarch64-linux.dependencies...
+remote: Enumerating objects: 6419, done.        
+remote: Counting objects:   0% (1/308)        remote: Counting objects:   1% (4/308)        remote: Counting objects:   2% (7/308)        remote: Counting objects:   3% (10/308)        remote: Counting objects:   4% (13/308)        remote: Counting objects:   5% (16/308)        remote: Counting objects:   6% (19/308)        remote: Counting objects:   7% (22/308)        remote: Counting objects:   8% (25/308)        remote: Counting objects:   9% (28/308)        remote: Counting objects:  10% (31/308)        remote: Counting objects:  11% (34/308)        remote: Counting objects:  12% (37/308)        remote: Counting objects:  13% (41/308)        remote: Counting objects:  14% (44/308)        remote: Counting objects:  15% (47/308)        remote: Counting objects:  16% (50/308)        remote: Counting objects:  17% (53/308)        remote: Counting objects:  18% (56/308)        remote: Counting objects:  19% (59/308)        remote: Counting objects:  20% (62/308)        remote: Counting objects:  21% (65/308)        remote: Counting objects:  22% (68/308)        remote: Counting objects:  23% (71/308)        remote: Counting objects:  24% (74/308)        remote: Counting objects:  25% (77/308)        remote: Counting objects:  26% (81/308)        remote: Counting objects:  27% (84/308)        remote: Counting objects:  28% (87/308)        remote: Counting objects:  29% (90/308)        remote: Counting objects:  30% (93/308)        remote: Counting objects:  31% (96/308)        remote: Counting objects:  32% (99/308)        remote: Counting objects:  33% (102/308)        remote: Counting objects:  34% (105/308)        remote: Counting objects:  35% (108/308)        remote: Counting objects:  36% (111/308)        remote: Counting objects:  37% (114/308)        remote: Counting objects:  38% (118/308)        remote: Counting objects:  39% (121/308)        remote: Counting objects:  40% (124/308)        remote: Counting objects:  41% (127/308)        remote: Counting objects:  42% (130/308)        remote: Counting objects:  43% (133/308)        remote: Counting objects:  44% (136/308)        remote: Counting objects:  45% (139/308)        remote: Counting objects:  46% (142/308)        remote: Counting objects:  47% (145/308)        remote: Counting objects:  48% (148/308)        remote: Counting objects:  49% (151/308)        remote: Counting objects:  50% (154/308)        remote: Counting objects:  51% (158/308)        remote: Counting objects:  52% (161/308)        remote: Counting objects:  53% (164/308)        remote: Counting objects:  54% (167/308)        remote: Counting objects:  55% (170/308)        remote: Counting objects:  56% (173/308)        remote: Counting objects:  57% (176/308)        remote: Counting objects:  58% (179/308)        remote: Counting objects:  59% (182/308)        remote: Counting objects:  60% (185/308)        remote: Counting objects:  61% (188/308)        remote: Counting objects:  62% (191/308)        remote: Counting objects:  63% (195/308)        remote: Counting objects:  64% (198/308)        remote: Counting objects:  65% (201/308)        remote: Counting objects:  66% (204/308)        remote: Counting objects:  67% (207/308)        remote: Counting objects:  68% (210/308)        remote: Counting objects:  69% (213/308)        remote: Counting objects:  70% (216/308)        remote: Counting objects:  71% (219/308)        remote: Counting objects:  72% (222/308)        remote: Counting objects:  73% (225/308)        remote: Counting objects:  74% (228/308)        remote: Counting objects:  75% (231/308)        remote: Counting objects:  76% (235/308)        remote: Counting objects:  77% (238/308)        remote: Counting objects:  78% (241/308)        remote: Counting objects:  79% (244/308)        remote: Counting objects:  80% (247/308)        remote: Counting objects:  81% (250/308)        remote: Counting objects:  82% (253/308)        remote: Counting objects:  83% (256/308)        remote: Counting objects:  84% (259/308)        remote: Counting objects:  85% (262/308)        remote: Counting objects:  86% (265/308)        remote: Counting objects:  87% (268/308)        remote: Counting objects:  88% (272/308)        remote: Counting objects:  89% (275/308)        remote: Counting objects:  90% (278/308)        remote: Counting objects:  91% (281/308)        remote: Counting objects:  92% (284/308)        remote: Counting objects:  93% (287/308)        remote: Counting objects:  94% (290/308)        remote: Counting objects:  95% (293/308)        remote: Counting objects:  96% (296/308)        remote: Counting objects:  97% (299/308)        remote: Counting objects:  98% (302/308)        remote: Counting objects:  99% (305/308)        remote: Counting objects: 100% (308/308)        remote: Counting objects: 100% (308/308), done.        
+remote: Compressing objects:   1% (1/55)        remote: Compressing objects:   3% (2/55)        remote: Compressing objects:   5% (3/55)        remote: Compressing objects:   7% (4/55)        remote: Compressing objects:   9% (5/55)        remote: Compressing objects:  10% (6/55)        remote: Compressing objects:  12% (7/55)        remote: Compressing objects:  14% (8/55)        remote: Compressing objects:  16% (9/55)        remote: Compressing objects:  18% (10/55)        remote: Compressing objects:  20% (11/55)        remote: Compressing objects:  21% (12/55)        remote: Compressing objects:  23% (13/55)        remote: Compressing objects:  25% (14/55)        remote: Compressing objects:  27% (15/55)        remote: Compressing objects:  29% (16/55)        remote: Compressing objects:  30% (17/55)        remote: Compressing objects:  32% (18/55)        remote: Compressing objects:  34% (19/55)        remote: Compressing objects:  36% (20/55)        remote: Compressing objects:  38% (21/55)        remote: Compressing objects:  40% (22/55)        remote: Compressing objects:  41% (23/55)        remote: Compressing objects:  43% (24/55)        remote: Compressing objects:  45% (25/55)        remote: Compressing objects:  47% (26/55)        remote: Compressing objects:  49% (27/55)        remote: Compressing objects:  50% (28/55)        remote: Compressing objects:  52% (29/55)        remote: Compressing objects:  54% (30/55)        remote: Compressing objects:  56% (31/55)        remote: Compressing objects:  58% (32/55)        remote: Compressing objects:  60% (33/55)        remote: Compressing objects:  61% (34/55)        remote: Compressing objects:  63% (35/55)        remote: Compressing objects:  65% (36/55)        remote: Compressing objects:  67% (37/55)        remote: Compressing objects:  69% (38/55)        remote: Compressing objects:  70% (39/55)        remote: Compressing objects:  72% (40/55)        remote: Compressing objects:  74% (41/55)        remote: Compressing objects:  76% (42/55)        remote: Compressing objects:  78% (43/55)        remote: Compressing objects:  80% (44/55)        remote: Compressing objects:  81% (45/55)        remote: Compressing objects:  83% (46/55)        remote: Compressing objects:  85% (47/55)        remote: Compressing objects:  87% (48/55)        remote: Compressing objects:  89% (49/55)        remote: Compressing objects:  90% (50/55)        remote: Compressing objects:  92% (51/55)        remote: Compressing objects:  94% (52/55)        remote: Compressing objects:  96% (53/55)        remote: Compressing objects:  98% (54/55)        remote: Compressing objects: 100% (55/55)        remote: Compressing objects: 100% (55/55), done.        
+Receiving objects:   0% (1/6419)Receiving objects:   1% (65/6419)Receiving objects:   2% (129/6419)Receiving objects:   3% (193/6419)Receiving objects:   4% (257/6419)Receiving objects:   5% (321/6419)Receiving objects:   6% (386/6419)Receiving objects:   7% (450/6419)Receiving objects:   8% (514/6419)Receiving objects:   9% (578/6419)Receiving objects:  10% (642/6419)Receiving objects:  11% (707/6419)Receiving objects:  12% (771/6419)Receiving objects:  13% (835/6419)Receiving objects:  14% (899/6419)Receiving objects:  15% (963/6419)Receiving objects:  16% (1028/6419)Receiving objects:  17% (1092/6419)Receiving objects:  18% (1156/6419)Receiving objects:  19% (1220/6419)Receiving objects:  20% (1284/6419)Receiving objects:  21% (1348/6419)Receiving objects:  22% (1413/6419)Receiving objects:  23% (1477/6419)Receiving objects:  24% (1541/6419)Receiving objects:  25% (1605/6419)Receiving objects:  26% (1669/6419)Receiving objects:  27% (1734/6419)Receiving objects:  28% (1798/6419)Receiving objects:  29% (1862/6419)Receiving objects:  30% (1926/6419)Receiving objects:  31% (1990/6419)Receiving objects:  32% (2055/6419)Receiving objects:  33% (2119/6419)Receiving objects:  34% (2183/6419)Receiving objects:  35% (2247/6419)Receiving objects:  36% (2311/6419)Receiving objects:  37% (2376/6419)Receiving objects:  38% (2440/6419)Receiving objects:  39% (2504/6419)Receiving objects:  40% (2568/6419)Receiving objects:  41% (2632/6419)Receiving objects:  42% (2696/6419)Receiving objects:  43% (2761/6419)Receiving objects:  44% (2825/6419)Receiving objects:  45% (2889/6419), 3.35 MiB | 6.58 MiB/sReceiving objects:  46% (2953/6419), 3.35 MiB | 6.58 MiB/sReceiving objects:  46% (2971/6419), 6.84 MiB | 6.70 MiB/sReceiving objects:  47% (3017/6419), 6.84 MiB | 6.70 MiB/sReceiving objects:  48% (3082/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  49% (3146/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  50% (3210/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  51% (3274/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  52% (3338/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  53% (3403/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  54% (3467/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  55% (3531/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  56% (3595/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  57% (3659/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  58% (3724/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  59% (3788/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  60% (3852/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  61% (3916/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  62% (3980/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  63% (4044/6419), 9.40 MiB | 6.18 MiB/sReceiving objects:  63% (4106/6419), 11.59 MiB | 5.73 MiB/sReceiving objects:  63% (4106/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  64% (4109/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  65% (4173/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  66% (4237/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  67% (4301/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  68% (4365/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  69% (4430/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  70% (4494/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  71% (4558/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  72% (4622/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  73% (4686/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  74% (4751/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  75% (4815/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  76% (4879/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  77% (4943/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  78% (5007/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  79% (5072/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  80% (5136/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  81% (5200/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  82% (5264/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  83% (5328/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  84% (5392/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  85% (5457/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  86% (5521/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  87% (5585/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  88% (5649/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  89% (5713/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  90% (5778/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  91% (5842/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  92% (5906/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  93% (5970/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  94% (6034/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  95% (6099/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  96% (6163/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  97% (6227/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  98% (6291/6419), 16.71 MiB | 5.52 MiB/sReceiving objects:  99% (6355/6419), 16.71 MiB | 5.52 MiB/sremote: Total 6419 (delta 262), reused 276 (delta 253), pack-reused 6111 (from 2)        
+Receiving objects: 100% (6419/6419), 16.71 MiB | 5.52 MiB/sReceiving objects: 100% (6419/6419), 18.66 MiB | 5.42 MiB/s, done.
+Resolving deltas:   0% (0/3961)Resolving deltas:   1% (40/3961)Resolving deltas:   2% (80/3961)Resolving deltas:   3% (119/3961)Resolving deltas:   4% (159/3961)Resolving deltas:   5% (199/3961)Resolving deltas:   6% (238/3961)Resolving deltas:   7% (278/3961)Resolving deltas:   8% (317/3961)Resolving deltas:   9% (357/3961)Resolving deltas:  10% (399/3961)Resolving deltas:  11% (437/3961)Resolving deltas:  12% (476/3961)Resolving deltas:  13% (515/3961)Resolving deltas:  14% (555/3961)Resolving deltas:  15% (597/3961)Resolving deltas:  16% (634/3961)Resolving deltas:  17% (674/3961)Resolving deltas:  18% (713/3961)Resolving deltas:  19% (753/3961)Resolving deltas:  20% (793/3961)Resolving deltas:  21% (832/3961)Resolving deltas:  22% (873/3961)Resolving deltas:  23% (912/3961)Resolving deltas:  24% (951/3961)Resolving deltas:  25% (991/3961)Resolving deltas:  26% (1031/3961)Resolving deltas:  27% (1070/3961)Resolving deltas:  28% (1110/3961)Resolving deltas:  29% (1150/3961)Resolving deltas:  30% (1189/3961)Resolving deltas:  31% (1228/3961)Resolving deltas:  32% (1268/3961)Resolving deltas:  33% (1308/3961)Resolving deltas:  34% (1347/3961)Resolving deltas:  35% (1387/3961)Resolving deltas:  36% (1428/3961)Resolving deltas:  37% (1466/3961)Resolving deltas:  38% (1506/3961)Resolving deltas:  39% (1545/3961)Resolving deltas:  40% (1585/3961)Resolving deltas:  41% (1625/3961)Resolving deltas:  42% (1664/3961)Resolving deltas:  43% (1704/3961)Resolving deltas:  44% (1743/3961)Resolving deltas:  45% (1783/3961)Resolving deltas:  46% (1823/3961)Resolving deltas:  47% (1862/3961)Resolving deltas:  48% (1902/3961)Resolving deltas:  49% (1941/3961)Resolving deltas:  50% (1982/3961)Resolving deltas:  51% (2021/3961)Resolving deltas:  52% (2060/3961)Resolving deltas:  53% (2100/3961)Resolving deltas:  54% (2139/3961)Resolving deltas:  55% (2179/3961)Resolving deltas:  56% (2219/3961)Resolving deltas:  57% (2258/3961)Resolving deltas:  58% (2298/3961)Resolving deltas:  59% (2338/3961)Resolving deltas:  60% (2377/3961)Resolving deltas:  61% (2417/3961)Resolving deltas:  62% (2456/3961)Resolving deltas:  63% (2496/3961)Resolving deltas:  64% (2536/3961)Resolving deltas:  65% (2575/3961)Resolving deltas:  66% (2615/3961)Resolving deltas:  67% (2654/3961)Resolving deltas:  68% (2694/3961)Resolving deltas:  69% (2734/3961)Resolving deltas:  70% (2773/3961)Resolving deltas:  71% (2813/3961)Resolving deltas:  72% (2855/3961)Resolving deltas:  73% (2892/3961)Resolving deltas:  74% (2932/3961)Resolving deltas:  75% (2971/3961)Resolving deltas:  76% (3013/3961)Resolving deltas:  77% (3050/3961)Resolving deltas:  78% (3090/3961)Resolving deltas:  79% (3130/3961)Resolving deltas:  80% (3169/3961)Resolving deltas:  81% (3209/3961)Resolving deltas:  82% (3249/3961)Resolving deltas:  83% (3288/3961)Resolving deltas:  84% (3328/3961)Resolving deltas:  85% (3367/3961)Resolving deltas:  86% (3407/3961)Resolving deltas:  87% (3447/3961)Resolving deltas:  88% (3486/3961)Resolving deltas:  89% (3526/3961)Resolving deltas:  90% (3565/3961)Resolving deltas:  91% (3605/3961)Resolving deltas:  92% (3645/3961)Resolving deltas:  93% (3684/3961)Resolving deltas:  94% (3725/3961)Resolving deltas:  95% (3763/3961)Resolving deltas:  96% (3803/3961)Resolving deltas:  97% (3843/3961)Resolving deltas:  98% (3882/3961)Resolving deltas:  99% (3923/3961)Resolving deltas: 100% (3961/3961)Resolving deltas: 100% (3961/3961), done.
+From https://github.com/gumshoe2020/bertie-tls
+ * [new branch]      badges                      -> badges
+ * [new branch]      chore/unused-deps           -> chore/unused-deps
+ * [new branch]      ci/fstar-cache              -> ci/fstar-cache
+ * [new branch]      ci/fstar-jobs               -> ci/fstar-jobs
+ * [new branch]      ci/hax-cache                -> ci/hax-cache
+ * [new branch]      ci/job-timeouts             -> ci/job-timeouts
+ * [new branch]      ci/lint-all-targets         -> ci/lint-all-targets
+ * [new branch]      ci/proverif-cache           -> ci/proverif-cache
+ * [new branch]      ci/recorded-floor           -> ci/recorded-floor
+ * [new branch]      ci/scratch-proof            -> ci/scratch-proof
+ * [new branch]      ci/shared-coverage          -> ci/shared-coverage
+ * [new branch]      coverage-data               -> coverage-data
+ * [new branch]      coverage/fc-v1.11.0         -> coverage/fc-v1.11.0
+ * [new branch]      coverage/fc-v1.12.0         -> coverage/fc-v1.12.0
+ * [new branch]      coverage/fc-v1.12.1         -> coverage/fc-v1.12.1
+ * [new branch]      coverage/fc-v1.12.3         -> coverage/fc-v1.12.3
+ * [new branch]      coverage/fc-v1.13.1         -> coverage/fc-v1.13.1
+ * [new branch]      coverage/fc-v1.13.2         -> coverage/fc-v1.13.2
+ * [new branch]      coverage/fc-v1.13.3         -> coverage/fc-v1.13.3
+ * [new branch]      coverage/fc-v1.7.3          -> coverage/fc-v1.7.3
+ * [new branch]      coverage/fc-v1.8.1          -> coverage/fc-v1.8.1
+ * [new branch]      coverage/fc-v1.8.4          -> coverage/fc-v1.8.4
+ * [new branch]      coverage/fc-v1.8.5          -> coverage/fc-v1.8.5
+ * [new branch]      coverage/fc-v1.9.1          -> coverage/fc-v1.9.1
+ * [new branch]      docs/coverage-p3a-m3-verdict -> docs/coverage-p3a-m3-verdict
+ * [new branch]      docs/readme-hax             -> docs/readme-hax
+ * [new branch]      fix/ch-supported-versions   -> fix/ch-supported-versions
+ * [new branch]      fix/doctest-port-race       -> fix/doctest-port-race
+ * [new branch]      fix/ecdsa-der               -> fix/ecdsa-der
+ * [new branch]      fix/encrypted-close-notify  -> fix/encrypted-close-notify
+ * [new branch]      fix/exporter-master-label   -> fix/exporter-master-label
+ * [new branch]      fix/fstar-writable-libs     -> fix/fstar-writable-libs
+ * [new branch]      fix/libcrux-ecdsa-rustsec-2026-0625 -> fix/libcrux-ecdsa-rustsec-2026-0625
+ * [new branch]      fix/psk-trunc-len           -> fix/psk-trunc-len
+ * [new branch]      fix/rfc8446-auth-rejects    -> fix/rfc8446-auth-rejects
+ * [new branch]      fix/rfc8446-client-rejects  -> fix/rfc8446-client-rejects
+ * [new branch]      fix/rfc8446-hello-rejects   -> fix/rfc8446-hello-rejects
+ * [new branch]      fix/rfc8446-record-rejects  -> fix/rfc8446-record-rejects
+ * [new branch]      main                        -> main
+ * [new branch]      pr/p3a-m2                   -> pr/p3a-m2
+ * [new branch]      pr/p3a-m3                   -> pr/p3a-m3
+ * [new branch]      proofs/bytes-content-contracts-m1 -> proofs/bytes-content-contracts-m1
+ * [new branch]      proofs/client-extract       -> proofs/client-extract
+ * [new branch]      proofs/der-spec-cfg-hax     -> proofs/der-spec-cfg-hax
+ * [new branch]      proofs/derive-split         -> proofs/derive-split
+ * [new branch]      proofs/key-store            -> proofs/key-store
+ * [new branch]      proofs/proverif-ci          -> proofs/proverif-ci
+ * [new branch]      proofs/psk-off              -> proofs/psk-off
+ * [new branch]      proofs/rfc8446-key-schedule -> proofs/rfc8446-key-schedule
+ * [new branch]      proofs/rfc8446-p3b-formats  -> proofs/rfc8446-p3b-formats
+ * [new branch]      proofs/rfc8446-p4-record    -> proofs/rfc8446-p4-record
+ * [new branch]      proofs/rfc8446-p5-handshake -> proofs/rfc8446-p5-handshake
+ * [new branch]      proofs/tls13cert            -> proofs/tls13cert
+ * [new branch]      proofs/tls13crypto          -> proofs/tls13crypto
+ * [new branch]      proofs/tls13record          -> proofs/tls13record
+ * [new branch]      proofs/tls13utils           -> proofs/tls13utils
+ * [new branch]      proofs/u16-encoder          -> proofs/u16-encoder
+ * [new branch]      proofs/xtr                  -> proofs/xtr
+ * [new branch]      refactor/keyschedule-labels -> refactor/keyschedule-labels
+ * [new branch]      test/ecdsa-der-outside      -> test/ecdsa-der-outside
+ * [new ref]         refs/pull/1/head            -> refs/pull/1/head
+ * [new ref]         refs/pull/10/head           -> refs/pull/10/head
+ * [new ref]         refs/pull/100/head          -> refs/pull/100/head
+ * [new ref]         refs/pull/101/head          -> refs/pull/101/head
+ * [new ref]         refs/pull/102/head          -> refs/pull/102/head
+ * [new ref]         refs/pull/103/head          -> refs/pull/103/head
+ * [new ref]         refs/pull/104/head          -> refs/pull/104/head
+ * [new ref]         refs/pull/105/head          -> refs/pull/105/head
+ * [new ref]         refs/pull/106/head          -> refs/pull/106/head
+ * [new ref]         refs/pull/107/head          -> refs/pull/107/head
+ * [new ref]         refs/pull/108/head          -> refs/pull/108/head
+ * [new ref]         refs/pull/109/head          -> refs/pull/109/head
+ * [new ref]         refs/pull/11/head           -> refs/pull/11/head
+ * [new ref]         refs/pull/110/head          -> refs/pull/110/head
+ * [new ref]         refs/pull/111/head          -> refs/pull/111/head
+ * [new ref]         refs/pull/112/head          -> refs/pull/112/head
+ * [new ref]         refs/pull/113/head          -> refs/pull/113/head
+ * [new ref]         refs/pull/114/head          -> refs/pull/114/head
+ * [new ref]         refs/pull/115/head          -> refs/pull/115/head
+ * [new ref]         refs/pull/116/head          -> refs/pull/116/head
+ * [new ref]         refs/pull/117/head          -> refs/pull/117/head
+ * [new ref]         refs/pull/118/head          -> refs/pull/118/head
+ * [new ref]         refs/pull/12/head           -> refs/pull/12/head
+ * [new ref]         refs/pull/13/head           -> refs/pull/13/head
+ * [new ref]         refs/pull/14/head           -> refs/pull/14/head
+ * [new ref]         refs/pull/15/head           -> refs/pull/15/head
+ * [new ref]         refs/pull/16/head           -> refs/pull/16/head
+ * [new ref]         refs/pull/17/head           -> refs/pull/17/head
+ * [new ref]         refs/pull/18/head           -> refs/pull/18/head
+ * [new ref]         refs/pull/2/head            -> refs/pull/2/head
+ * [new ref]         refs/pull/3/head            -> refs/pull/3/head
+ * [new ref]         refs/pull/4/head            -> refs/pull/4/head
+ * [new ref]         refs/pull/5/head            -> refs/pull/5/head
+ * [new ref]         refs/pull/6/head            -> refs/pull/6/head
+ * [new ref]         refs/pull/7/head            -> refs/pull/7/head
+ * [new ref]         refs/pull/8/head            -> refs/pull/8/head
+ * [new ref]         refs/pull/83/head           -> refs/pull/83/head
+ * [new ref]         refs/pull/84/head           -> refs/pull/84/head
+ * [new ref]         refs/pull/85/head           -> refs/pull/85/head
+ * [new ref]         refs/pull/86/head           -> refs/pull/86/head
+ * [new ref]         refs/pull/87/head           -> refs/pull/87/head
+ * [new ref]         refs/pull/88/head           -> refs/pull/88/head
+ * [new ref]         refs/pull/89/head           -> refs/pull/89/head
+ * [new ref]         refs/pull/9/head            -> refs/pull/9/head
+ * [new ref]         refs/pull/90/head           -> refs/pull/90/head
+ * [new ref]         refs/pull/91/head           -> refs/pull/91/head
+ * [new ref]         refs/pull/92/head           -> refs/pull/92/head
+ * [new ref]         refs/pull/93/head           -> refs/pull/93/head
+ * [new ref]         refs/pull/94/head           -> refs/pull/94/head
+ * [new ref]         refs/pull/95/head           -> refs/pull/95/head
+ * [new ref]         refs/pull/96/head           -> refs/pull/96/head
+ * [new ref]         refs/pull/97/head           -> refs/pull/97/head
+ * [new ref]         refs/pull/98/head           -> refs/pull/98/head
+ * [new ref]         refs/pull/99/head           -> refs/pull/99/head
+derivation evaluated to /nix/store/fs0nrgms9hli3bxwcri5199x13cl6gc4-verified-boundary-dependencies-0.1.0.drv
+checking derivation checks.aarch64-linux.tests...
+derivation evaluated to /nix/store/8f9isk7h0i0cj98jdbyr6zzy5rhyrx5z-scratch-server-0.1.0.drv
+checking flake output 'packages'...
+checking derivation packages.aarch64-linux.server...
+derivation evaluated to /nix/store/8f9isk7h0i0cj98jdbyr6zzy5rhyrx5z-scratch-server-0.1.0.drv
+checking derivation packages.aarch64-linux.server-static...
+derivation evaluated to /nix/store/bym4nbi5vd4sik39v863q9d4bqq7jkyk-scratch-server-static-aarch64-unknown-linux-musl-0.1.0.drv
+checking derivation packages.aarch64-linux.image...
+derivation evaluated to /nix/store/pflmg9qp2w41xgx0c24szkjymzkrmlc8-bertie-boundary.tar.gz.drv
+checking derivation packages.aarch64-linux.image-static...
+derivation evaluated to /nix/store/79brcm34ycqr861cs9j6z22sh9y4hr8y-bertie-boundary.tar.gz.drv
+checking derivation packages.aarch64-linux.verus...
+derivation evaluated to /nix/store/0sas49jwcd2vyjxg899ig6s2a2isw8dq-verus-0.2026.10.26.d17fbd0.drv
+checking derivation packages.aarch64-linux.default...
+derivation evaluated to /nix/store/79brcm34ycqr861cs9j6z22sh9y4hr8y-bertie-boundary.tar.gz.drv
+checking derivation packages.aarch64-linux.coverage...
+unpacking 'github:numtide/flake-utils/11707dc2f618dd54ca8739b309ec4fc024de578b?narHash=sha256-l0KFg5HjrsfsO/JpG%2Br7fRrqm12kzFHyUHqHCVpMMbI%3D' into the Git cache...
+unpacking 'github:nix-systems/default/da67096a3b9bf56a91d16901293e51ba5b49a27e?narHash=sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768%3D' into the Git cache...
+unpacking 'github:oxalica/rust-overlay/a35a6144b976f70827c2fe2f5c89d16d8f9179d8?narHash=sha256-vINZAJpXQTZd5cfh06Rcw7hesH7sGSvi%2BTn%2BHUieJn8%3D' into the Git cache...
+unpacking 'github:ipetkov/crane/471f8cd756349f4e86784ea10fdc9ccb91711fca?narHash=sha256-T1XWEFfw%2BiNrvlRczZS4BkaZJ5W3Z2Xp%2B31P2IShJj8%3D' into the Git cache...
+derivation evaluated to /nix/store/skp87m6k63cb1vz89pbvgrgcjrviai2s-scratch-server-coverage.drv
+running 1 flake checks...
+building '/nix/store/8f9isk7h0i0cj98jdbyr6zzy5rhyrx5z-scratch-server-0.1.0.drv'...
+scratch-server> Running phase: unpackPhase
+scratch-server> unpacking source archive /nix/store/xby7xcdwn3dj14a9j88r1fibk4k3difh-source
+scratch-server> source root is source
+scratch-server> Executing cargoSetupPostUnpackHook
+scratch-server> Finished cargoSetupPostUnpackHook
+scratch-server> Running phase: patchPhase
+scratch-server> Executing cargoSetupPostPatchHook
+scratch-server> Validating consistency between /nix/var/nix/builds/nix-1-3659755826/source/Cargo.lock and /nix/var/nix/builds/nix-1-3659755826/cargo-vendor-dir/Cargo.lock
+scratch-server> Finished cargoSetupPostPatchHook
+scratch-server> Running phase: updateAutotoolsGnuConfigScriptsPhase
+scratch-server> Running phase: configurePhase
+scratch-server> Running phase: buildPhase
+scratch-server> Executing cargoBuildHook
+scratch-server> cargoBuildHook flags: -j 12 --target aarch64-unknown-linux-gnu --offline --profile release
+scratch-server>    Compiling proc-macro2 v1.0.107
+scratch-server>    Compiling unicode-ident v1.0.27
+scratch-server>    Compiling quote v1.0.47
+scratch-server>    Compiling rand_core v0.10.1
+scratch-server>    Compiling libc v0.2.191
+scratch-server>    Compiling cfg-if v1.0.5
+scratch-server>    Compiling subtle v2.6.1
+scratch-server>    Compiling zeroize v1.9.1
+scratch-server>    Compiling typenum v1.20.1
+scratch-server>    Compiling getrandom v0.4.3
+scratch-server>    Compiling cmov v0.5.4
+scratch-server>    Compiling const-oid v0.10.3
+scratch-server>    Compiling autocfg v1.5.1
+scratch-server>    Compiling getrandom v0.3.4
+scratch-server>    Compiling rand v0.10.3
+scratch-server>    Compiling zerocopy v0.8.63
+scratch-server>    Compiling base64ct v1.8.3
+scratch-server>    Compiling ctutils v0.4.8
+scratch-server>    Compiling libcrux-secrets v0.0.7
+scratch-server>    Compiling cpubits v0.1.1
+scratch-server>    Compiling ff v0.14.0
+scratch-server>    Compiling pem-rfc7468 v1.0.0
+scratch-server>    Compiling hax-lib v0.3.7
+scratch-server>    Compiling verus_prettyplease v0.0.0-2026-09-06-0133
+scratch-server>    Compiling libcrux-intrinsics v0.0.9
+scratch-server>    Compiling group v0.14.0
+scratch-server>    Compiling hashbrown v0.17.1
+scratch-server>    Compiling num-traits v0.2.19
+scratch-server>    Compiling der v0.8.3
+scratch-server>    Compiling equivalent v1.0.3
+scratch-server>    Compiling libcrux-traits v0.0.9
+scratch-server>    Compiling base16ct v1.0.0
+scratch-server>    Compiling libcrux-sha3 v0.0.11
+scratch-server>    Compiling libcrux-secrets v0.0.8
+scratch-server>    Compiling libcrux-traits v0.0.10
+scratch-server>    Compiling vstd v0.0.0-2026-10-25-0158
+scratch-server>    Compiling convert_case v0.4.0
+scratch-server>    Compiling libcrux-ml-kem v0.0.11
+scratch-server>    Compiling hybrid-array v0.4.15
+scratch-server>    Compiling hax-lib v0.4.2
+scratch-server>    Compiling verus_builtin v0.0.0-2026-10-11-0230
+scratch-server>    Compiling indexmap v2.14.2
+scratch-server>    Compiling pem-rfc7468 v0.7.0
+scratch-server>    Compiling syn v2.0.119
+scratch-server>    Compiling syn v3.0.9
+scratch-server>    Compiling verus_syn v0.0.0-2026-09-06-0133
+scratch-server>    Compiling block-buffer v0.12.1
+scratch-server>    Compiling spki v0.8.1
+scratch-server>    Compiling sec1 v0.8.1
+scratch-server>    Compiling libcrux-platform v0.0.4
+scratch-server>    Compiling cpufeatures v0.3.1
+scratch-server>    Compiling pkcs8 v0.11.0
+scratch-server>    Compiling rand_core v0.9.5
+scratch-server>    Compiling crypto-common v0.2.2
+scratch-server>    Compiling crypto-bigint v0.7.11
+scratch-server>    Compiling digest v0.11.3
+scratch-server>    Compiling hmac v0.13.0
+scratch-server>    Compiling signature v3.0.0
+scratch-server>    Compiling sha2 v0.11.1
+scratch-server>    Compiling libcrux-macros v0.0.4
+scratch-server>    Compiling primefield v0.14.0
+scratch-server>    Compiling elliptic-curve v0.14.3
+scratch-server>    Compiling rfc6979 v0.6.0
+scratch-server>    Compiling wnaf v0.14.1
+scratch-server>    Compiling libcrux-hacl-rs v0.0.6
+scratch-server>    Compiling libcrux-hacl-rs v0.0.7
+scratch-server>    Compiling ppv-lite86 v0.2.21
+scratch-server>    Compiling primeorder v0.14.0
+scratch-server>    Compiling ecdsa v0.17.0
+scratch-server>    Compiling libcrux-sha2 v0.0.10
+scratch-server>    Compiling rand_chacha v0.9.0
+scratch-server>    Compiling rand v0.9.5
+scratch-server>    Compiling synstructure v0.13.2
+scratch-server>    Compiling p256 v0.14.0
+scratch-server>    Compiling libcrux-traits v0.0.3
+scratch-server>    Compiling libcrux-macros v0.0.3
+scratch-server>    Compiling hax-lib-macros v0.3.7
+scratch-server>    Compiling hax-lib-macros v0.4.2
+scratch-server>    Compiling libcrux-p256 v0.0.10
+scratch-server>    Compiling libcrux-sha2 v0.0.9
+scratch-server>    Compiling libcrux-curve25519 v0.0.9
+scratch-server>    Compiling libcrux-hacl-rs v0.0.3
+scratch-server>    Compiling libcrux-hacl-rs v0.0.5
+scratch-server>    Compiling libcrux-secrets v0.0.6
+scratch-server>    Compiling libcrux-traits v0.0.8
+scratch-server>    Compiling libcrux-ecdsa v0.0.10
+scratch-server>    Compiling libcrux-p256 v0.0.9
+scratch-server>    Compiling verus_builtin_macros v0.0.0-2026-10-25-0158
+scratch-server>    Compiling verus_state_machines_macros v0.0.0-2026-10-25-0158
+scratch-server>    Compiling libcrux-ecdh v0.0.9
+scratch-server>    Compiling libcrux-kem v0.0.10
+scratch-server>    Compiling libcrux-sha2 v0.0.3
+scratch-server>    Compiling libcrux-poly1305 v0.0.6
+scratch-server>    Compiling libcrux-chacha20poly1305 v0.0.9
+scratch-server>    Compiling libcrux-hmac v0.0.3
+scratch-server>    Compiling libcrux-hkdf v0.0.3
+scratch-server>    Compiling bertie-tls v0.1.0-pre.2 (https://github.com/gumshoe2020/bertie-tls?rev=1362c095cc88e5b06dabb71ea2a4568fc2662756#1362c095)
+scratch-server>    Compiling transport-core v0.1.0 (/nix/var/nix/builds/nix-1-3659755826/source/crates/transport-core)
+scratch-server>    Compiling http-subset v0.1.0 (/nix/var/nix/builds/nix-1-3659755826/source/crates/http-subset)
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/http-subset/src/lib.rs:3:9
+scratch-server>   |
+scratch-server> 3 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server>   |
+scratch-server>   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+scratch-server> 
+scratch-server> warning: `http-subset` (lib) generated 1 warning (run `cargo fix --lib -p http-subset` to apply 1 suggestion)
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/lib.rs:3:9
+scratch-server>   |
+scratch-server> 3 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server>   |
+scratch-server>   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+scratch-server> 
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/aead.rs:3:9
+scratch-server>   |
+scratch-server> 3 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/record.rs:3:9
+scratch-server>   |
+scratch-server> 3 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `TAG_LEN`
+scratch-server>  --> crates/transport-core/src/record.rs:5:31
+scratch-server>   |
+scratch-server> 5 | use crate::aead::{sealed_len, TAG_LEN};
+scratch-server>   |                               ^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/app.rs:4:9
+scratch-server>   |
+scratch-server> 4 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `vstd::prelude::*`
+scratch-server>  --> crates/transport-core/src/app.rs:5:5
+scratch-server>   |
+scratch-server> 5 | use vstd::prelude::*;
+scratch-server>   |     ^^^^^^^^^^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/io.rs:4:9
+scratch-server>   |
+scratch-server> 4 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/hello.rs:4:9
+scratch-server>   |
+scratch-server> 4 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/../../http-subset/src/lib.rs:3:9
+scratch-server>   |
+scratch-server> 3 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server> 
+scratch-server>    Compiling scratch-server v0.1.0 (/nix/var/nix/builds/nix-1-3659755826/source)
+scratch-server> warning: `transport-core` (lib) generated 9 warnings (run `cargo fix --lib -p transport-core` to apply 9 suggestions)
+scratch-server> warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+scratch-server>   --> src/main.rs:92:14
+scratch-server>    |
+scratch-server> 92 |             .fetch_update(Ordering::Relaxed, Ordering::Relaxed, transport_core::io::admit)
+scratch-server>    |              ^^^^^^^^^^^^
+scratch-server>    |
+scratch-server>    = note: `#[warn(deprecated)]` on by default
+scratch-server> help: replace the use of the deprecated method
+scratch-server>    |
+scratch-server> 92 -             .fetch_update(Ordering::Relaxed, Ordering::Relaxed, transport_core::io::admit)
+scratch-server> 92 +             .try_update(Ordering::Relaxed, Ordering::Relaxed, transport_core::io::admit)
+scratch-server>    |
+scratch-server> 
+scratch-server> warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+scratch-server>    --> src/main.rs:107:28
+scratch-server>     |
+scratch-server> 107 |             let _ = active.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |n| {
+scratch-server>     |                            ^^^^^^^^^^^^
+scratch-server>     |
+scratch-server> help: replace the use of the deprecated method
+scratch-server>     |
+scratch-server> 107 -             let _ = active.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |n| {
+scratch-server> 107 +             let _ = active.try_update(Ordering::Relaxed, Ordering::Relaxed, |n| {
+scratch-server>     |
+scratch-server> 
+scratch-server> warning: `scratch-server` (bin "scratch-server") generated 2 warnings (run `cargo fix --bin "scratch-server" -p scratch-server` to apply 2 suggestions)
+scratch-server>     Finished `release` profile [optimized] target(s) in 14.77s
+scratch-server> Executing cargoInstallPostBuildHook
+scratch-server> Finished cargoInstallPostBuildHook
+scratch-server> Finished cargoBuildHook
+scratch-server> Running phase: checkPhase
+scratch-server> Executing cargoCheckHook
+scratch-server> cargoCheckHook flags: -j 12 --profile release --target aarch64-unknown-linux-gnu --offline --
+scratch-server>    Compiling getrandom v0.4.3
+scratch-server>    Compiling cfg-if v1.0.5
+scratch-server>    Compiling rand_core v0.10.1
+scratch-server>    Compiling zeroize v1.9.1
+scratch-server>    Compiling libc v0.2.191
+scratch-server>    Compiling num-traits v0.2.19
+scratch-server>    Compiling subtle v2.6.1
+scratch-server>    Compiling typenum v1.20.1
+scratch-server>    Compiling cmov v0.5.4
+scratch-server>    Compiling libcrux-secrets v0.0.7
+scratch-server>    Compiling const-oid v0.10.3
+scratch-server>    Compiling libcrux-hacl-rs v0.0.6
+scratch-server>    Compiling base64ct v1.8.3
+scratch-server>    Compiling zerocopy v0.8.63
+scratch-server>    Compiling cpubits v0.1.1
+scratch-server>    Compiling ff v0.14.0
+scratch-server>    Compiling libcrux-intrinsics v0.0.9
+scratch-server>    Compiling base16ct v1.0.0
+scratch-server>    Compiling ctutils v0.4.8
+scratch-server>    Compiling libcrux-secrets v0.0.8
+scratch-server>    Compiling group v0.14.0
+scratch-server>    Compiling hax-lib v0.3.7
+scratch-server>    Compiling pem-rfc7468 v1.0.0
+scratch-server>    Compiling libcrux-hacl-rs v0.0.3
+scratch-server>    Compiling libcrux-hacl-rs v0.0.7
+scratch-server>    Compiling libcrux-secrets v0.0.6
+scratch-server>    Compiling rand v0.10.3
+scratch-server>    Compiling crypto-common v0.2.2
+scratch-server>    Compiling der v0.8.3
+scratch-server>    Compiling libcrux-hacl-rs v0.0.5
+scratch-server>    Compiling hybrid-array v0.4.15
+scratch-server>    Compiling getrandom v0.3.4
+scratch-server>    Compiling libcrux-platform v0.0.4
+scratch-server>    Compiling rand_core v0.9.5
+scratch-server>    Compiling libcrux-traits v0.0.9
+scratch-server>    Compiling digest v0.11.3
+scratch-server>    Compiling crypto-bigint v0.7.11
+scratch-server>    Compiling version_check v0.9.5
+scratch-server>    Compiling verus_builtin v0.0.0-2026-10-11-0230
+scratch-server>    Compiling block-buffer v0.12.1
+scratch-server>    Compiling spki v0.8.1
+scratch-server>    Compiling libcrux-sha3 v0.0.11
+scratch-server>    Compiling pkcs8 v0.11.0
+scratch-server>    Compiling libcrux-traits v0.0.10
+scratch-server>    Compiling sec1 v0.8.1
+scratch-server>    Compiling libcrux-sha2 v0.0.10
+scratch-server>    Compiling hmac v0.13.0
+scratch-server>    Compiling const-oid v0.9.6
+scratch-server>    Compiling der v0.7.10
+scratch-server>    Compiling signature v3.0.0
+scratch-server>    Compiling libcrux-ml-kem v0.0.11
+scratch-server>    Compiling generic-array v0.14.9
+scratch-server>    Compiling libcrux-traits v0.0.8
+scratch-server>    Compiling vstd v0.0.0-2026-10-25-0158
+scratch-server>    Compiling libcrux-p256 v0.0.10
+scratch-server>    Compiling libcrux-sha2 v0.0.9
+scratch-server>    Compiling ppv-lite86 v0.2.21
+scratch-server>    Compiling rand_chacha v0.9.0
+scratch-server>    Compiling rand v0.9.5
+scratch-server>    Compiling primefield v0.14.0
+scratch-server>    Compiling elliptic-curve v0.14.3
+scratch-server>    Compiling libcrux-curve25519 v0.0.9
+scratch-server>    Compiling libcrux-traits v0.0.3
+scratch-server>    Compiling libcrux-p256 v0.0.9
+scratch-server>    Compiling libcrux-sha2 v0.0.3
+scratch-server>    Compiling wnaf v0.14.1
+scratch-server>    Compiling libcrux-poly1305 v0.0.6
+scratch-server>    Compiling rfc6979 v0.6.0
+scratch-server>    Compiling cpufeatures v0.3.1
+scratch-server>    Compiling rustls-pki-types v1.15.1
+scratch-server>    Compiling time-core v0.1.9
+scratch-server>    Compiling num-conv v0.2.2
+scratch-server>    Compiling deranged v0.5.9
+scratch-server>    Compiling powerfmt v0.2.1
+scratch-server>    Compiling libcrux-hmac v0.0.3
+scratch-server>    Compiling libcrux-hkdf v0.0.3
+scratch-server>    Compiling libcrux-ecdh v0.0.9
+scratch-server>    Compiling libcrux-kem v0.0.10
+scratch-server>    Compiling sha2 v0.11.1
+scratch-server>    Compiling time v0.3.55
+scratch-server>    Compiling libcrux-chacha20poly1305 v0.0.9
+scratch-server>    Compiling ecdsa v0.17.0
+scratch-server>    Compiling primeorder v0.14.0
+scratch-server>    Compiling libcrux-ecdsa v0.0.10
+scratch-server>    Compiling hax-lib v0.4.2
+scratch-server>    Compiling untrusted v0.9.0
+scratch-server>    Compiling httparse v1.10.1
+scratch-server>    Compiling rustls v0.23.46
+scratch-server>    Compiling bertie-tls v0.1.0-pre.2 (https://github.com/gumshoe2020/bertie-tls?rev=1362c095cc88e5b06dabb71ea2a4568fc2662756#1362c095)
+scratch-server>    Compiling p256 v0.14.0
+scratch-server>    Compiling rustls-webpki v0.103.16
+scratch-server>    Compiling yasna v0.5.2
+scratch-server>    Compiling transport-core v0.1.0 (/nix/var/nix/builds/nix-1-3659755826/source/crates/transport-core)
+scratch-server>    Compiling http-subset v0.1.0 (/nix/var/nix/builds/nix-1-3659755826/source/crates/http-subset)
+scratch-server>    Compiling libcrux-hmac v0.0.9
+scratch-server>    Compiling spki v0.7.3
+scratch-server>    Compiling libcrux-poly1305 v0.0.7
+scratch-server>    Compiling pem-rfc7468 v0.7.0
+scratch-server>    Compiling chacha20 v0.10.2
+scratch-server>    Compiling rand_xorshift v0.5.0
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/http-subset/src/lib.rs:3:9
+scratch-server>   |
+scratch-server> 3 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server>   |
+scratch-server>   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+scratch-server> 
+scratch-server>    Compiling unarray v0.1.4
+scratch-server>    Compiling core_detect v1.0.0
+scratch-server>    Compiling base16ct v0.2.0
+scratch-server>    Compiling once_cell v1.21.4
+scratch-server> warning: `http-subset` (lib) generated 1 warning (run `cargo fix --lib -p http-subset` to apply 1 suggestion)
+scratch-server>    Compiling regex-syntax v0.8.11
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/lib.rs:3:9
+scratch-server>   |
+scratch-server> 3 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server>   |
+scratch-server>   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+scratch-server> 
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/aead.rs:3:9
+scratch-server>   |
+scratch-server> 3 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/record.rs:3:9
+scratch-server>   |
+scratch-server> 3 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `TAG_LEN`
+scratch-server>  --> crates/transport-core/src/record.rs:5:31
+scratch-server>   |
+scratch-server> 5 | use crate::aead::{sealed_len, TAG_LEN};
+scratch-server>   |                               ^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/app.rs:4:9
+scratch-server>   |
+scratch-server> 4 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `vstd::prelude::*`
+scratch-server>  --> crates/transport-core/src/app.rs:5:5
+scratch-server>   |
+scratch-server> 5 | use vstd::prelude::*;
+scratch-server>   |     ^^^^^^^^^^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/io.rs:4:9
+scratch-server>   |
+scratch-server> 4 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/hello.rs:4:9
+scratch-server>   |
+scratch-server> 4 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server> 
+scratch-server> warning: unused import: `self::spec::*`
+scratch-server>  --> crates/transport-core/src/../../http-subset/src/lib.rs:3:9
+scratch-server>   |
+scratch-server> 3 | pub use self::spec::*;
+scratch-server>   |         ^^^^^^^^^^^^^
+scratch-server> 
+scratch-server>    Compiling bitflags v2.13.2
+scratch-server>    Compiling sec1 v0.7.3
+scratch-server> warning: `transport-core` (lib) generated 9 warnings (run `cargo fix --lib -p transport-core` to apply 9 suggestions)
+scratch-server>    Compiling rcgen v0.14.5
+scratch-server>    Compiling pkcs8 v0.10.2
+scratch-server>    Compiling libcrux-chacha20poly1305 v0.0.10
+scratch-server>    Compiling libcrux-hkdf v0.0.9
+scratch-server>    Compiling libcrux-ecdsa v0.0.9
+scratch-server>    Compiling scratch-server v0.1.0 (/nix/var/nix/builds/nix-1-3659755826/source)
+scratch-server> warning: `http-subset` (lib) generated 1 warning (1 duplicate)
+scratch-server> warning: `transport-core` (lib) generated 9 warnings (9 duplicates)
+scratch-server>    Compiling proptest v1.12.0
+scratch-server> warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+scratch-server>   --> src/main.rs:92:14
+scratch-server>    |
+scratch-server> 92 |             .fetch_update(Ordering::Relaxed, Ordering::Relaxed, transport_core::io::admit)
+scratch-server>    |              ^^^^^^^^^^^^
+scratch-server>    |
+scratch-server>    = note: `#[warn(deprecated)]` on by default
+scratch-server> help: replace the use of the deprecated method
+scratch-server>    |
+scratch-server> 92 -             .fetch_update(Ordering::Relaxed, Ordering::Relaxed, transport_core::io::admit)
+scratch-server> 92 +             .try_update(Ordering::Relaxed, Ordering::Relaxed, transport_core::io::admit)
+scratch-server>    |
+scratch-server> 
+scratch-server> warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+scratch-server>    --> src/main.rs:107:28
+scratch-server>     |
+scratch-server> 107 |             let _ = active.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |n| {
+scratch-server>     |                            ^^^^^^^^^^^^
+scratch-server>     |
+scratch-server> help: replace the use of the deprecated method
+scratch-server>     |
+scratch-server> 107 -             let _ = active.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |n| {
+scratch-server> 107 +             let _ = active.try_update(Ordering::Relaxed, Ordering::Relaxed, |n| {
+scratch-server>     |
+scratch-server> 
+scratch-server> warning: function `load_config` is never used
+scratch-server>    --> src/tls_test_provider.rs:414:8
+scratch-server>     |
+scratch-server> 414 | pub fn load_config(directory: &Path) -> io::Result<Arc<rustls::ServerConfig>> {
+scratch-server>     |        ^^^^^^^^^^^
+scratch-server>     |
+scratch-server>     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+scratch-server> 
+scratch-server> warning: function `rustls_server_config` is never used
+scratch-server>    --> src/tls_test_provider.rs:423:8
+scratch-server>     |
+scratch-server> 423 | pub fn rustls_server_config(
+scratch-server>     |        ^^^^^^^^^^^^^^^^^^^^
+scratch-server> 
+scratch-server> warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+scratch-server>   --> tests/stage16_admission.rs:37:30
+scratch-server>    |
+scratch-server> 37 |         let result = counter.fetch_update(Ordering::Relaxed, Ordering::Relaxed, admit);
+scratch-server>    |                              ^^^^^^^^^^^^
+scratch-server>    |
+scratch-server>    = note: `#[warn(deprecated)]` on by default
+scratch-server> help: replace the use of the deprecated method
+scratch-server>    |
+scratch-server> 37 -         let result = counter.fetch_update(Ordering::Relaxed, Ordering::Relaxed, admit);
+scratch-server> 37 +         let result = counter.try_update(Ordering::Relaxed, Ordering::Relaxed, admit);
+scratch-server>    |
+scratch-server> 
+scratch-server> warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+scratch-server>   --> tests/stage16_admission.rs:41:21
+scratch-server>    |
+scratch-server> 41 |             counter.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |n| Some(release(n))).unwrap();
+scratch-server>    |                     ^^^^^^^^^^^^
+scratch-server>    |
+scratch-server> help: replace the use of the deprecated method
+scratch-server>    |
+scratch-server> 41 -             counter.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |n| Some(release(n))).unwrap();
+scratch-server> 41 +             counter.try_update(Ordering::Relaxed, Ordering::Relaxed, |n| Some(release(n))).unwrap();
+scratch-server>    |
+scratch-server> 
+scratch-server> warning: `scratch-server` (bin "scratch-server" test) generated 2 warnings (run `cargo fix --bin "scratch-server" -p scratch-server --tests` to apply 2 suggestions)
+scratch-server> warning: `scratch-server` (test "stage16_admission") generated 2 warnings (run `cargo fix --test "stage16_admission" -p scratch-server` to apply 2 suggestions)
+scratch-server> warning: `scratch-server` (bin "scratch-server") generated 2 warnings (2 duplicates)
+scratch-server> warning: `scratch-server` (lib test) generated 2 warnings
+scratch-server>     Finished `release` profile [optimized] target(s) in 26.09s
+scratch-server>      Running unittests src/lib.rs (target/aarch64-unknown-linux-gnu/release/deps/scratch_server-2c4ff2745bba633c)
+scratch-server> 
+scratch-server> running 32 tests
+scratch-server> test dispatch_oracle::stage14_compatibility_header_spans_contain_bare_line_breaks ... ok
+scratch-server> test dispatch_oracle::stage14_compatibility_malformed_name_changes_rejection_diagnostic ... ok
+scratch-server> test tls::test_provider::binary_handshake_tests::binary_rustls_handshakes ... ignored
+scratch-server> test policy_tests::diagnostic_classes_and_privacy ... ok
+scratch-server> test io_tests::stage16_classification_all_error_kinds ... ok
+scratch-server> test io_tests::stage16_deadline_equivalence_100000 ... ok
+scratch-server> test tls::test_provider::record_tests::stage15_inner_plaintext_exact_capacity ... ok
+scratch-server> test tls::test_provider::tests::aead_rejects_tampered_record_and_x25519_rejects_low_order ... ok
+scratch-server> test tls::test_provider::record_tests::stage15_aad_equivalence_80001 ... ok
+scratch-server> test dispatch_oracle::stage14_preserved_oracle_sanitizer_and_limiter ... ok
+scratch-server> test tls::test_provider::tests::bertie_healthcheck_closed_port ... ok
+scratch-server> test policy_tests::unknown_log_is_bounded_in_every_sliding_minute ... ok
+scratch-server> test tls::test_provider::tests::bertie_healthcheck_rejects_non_tls_alert_and_bad_framing ... ok
+scratch-server> test tls::test_provider::tests::bertie_healthcheck_serverhello ... ok
+scratch-server> test tls::test_provider::tests::hkdf_rfc5869_case1_and_hash_fork ... ok
+scratch-server> test tls::test_provider::record_tests::stage15_key_shape_and_offers_equivalence ... ok
+scratch-server> test dispatch_oracle::stage14_sanitizer_equivalence_random_names ... ok
+scratch-server> status=400 reason=grammar
+scratch-server> test dispatch_oracle::stage14_limiter_equivalence_sliding_windows ... ok
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=200 note=unknown_header name=DNT
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=200 note=unknown_header name=DNT
+scratch-server> status=400 reason=grammar
+scratch-server> status=200 note=unknown_header name=DNT
+scratch-server> status=400 reason=grammar
+scratch-server> status=200 note=unknown_header name=DNT
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=tE
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=tE
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=tE
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=tE
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=tRaIlEr
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=tRaIlEr
+scratch-server> test tls::test_provider::tests::bertie_alert_and_corrupt_record_never_dispatch ... ok
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=tRaIlEr
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=tRaIlEr
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=eXpEcT
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=eXpEcT
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=eXpEcT
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=eXpEcT
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=uPgRaDe
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=uPgRaDe
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=uPgRaDe
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=uPgRaDe
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=hTtP2-sEtTiNgS
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=hTtP2-sEtTiNgS
+scratch-server> status=400 reason=unknown_header name=hosts
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=hTtP2-sEtTiNgS
+scratch-server> status=400 reason=hard_reject name=hTtP2-sEtTiNgS
+scratch-server> status=400 reason=hard_reject name=pRoXy-cOnNeCtIoN
+scratch-server> status=400 reason=hard_reject name=pRoXy-cOnNeCtIoN
+scratch-server> status=400 reason=hard_reject name=pRoXy-cOnNeCtIoN
+scratch-server> status=400 reason=hard_reject name=pRoXy-cOnNeCtIoN
+scratch-server> status=400 reason=hard_reject name=kEeP-AlIvE
+scratch-server> status=400 reason=hard_reject name=kEeP-AlIvE
+scratch-server> status=400 reason=hard_reject name=kEeP-AlIvE
+scratch-server> status=400 reason=hard_reject name=kEeP-AlIvE
+scratch-server> status=400 reason=guarded name=cOoKiE
+scratch-server> status=400 reason=guarded name=cOoKiE
+scratch-server> status=400 reason=guarded name=cOoKiE
+scratch-server> status=400 reason=guarded name=cOoKiE
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=aUtHoRiZaTiOn
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=aUtHoRiZaTiOn
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=aUtHoRiZaTiOn
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=aUtHoRiZaTiOn
+scratch-server> status=400 reason=unknown_header name=X-Test
+scratch-server> status=400 reason=guarded name=pRoXy-aUtHoRiZaTiOn
+scratch-server> status=400 reason=hard_reject name=Content-Length
+scratch-server> test io_tests::stage16_port_exhaustive_and_random ... ok
+scratch-server> status=400 reason=guarded name=pRoXy-aUtHoRiZaTiOn
+scratch-server> status=400 reason=hard_reject name=Transfer-Encoding
+scratch-server> status=400 reason=guarded name=pRoXy-aUtHoRiZaTiOn
+scratch-server> status=400 reason=unknown_header name=Host
+scratch-server> status=400 reason=guarded name=pRoXy-aUtHoRiZaTiOn
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=duplicate name=Host
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=size
+scratch-server> status=400 reason=guarded name=rAnGe
+scratch-server> status=400 reason=guarded name=rAnGe
+scratch-server> status=400 reason=guarded name=rAnGe
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=rAnGe
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=iF-RaNgE
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=iF-RaNgE
+scratch-server> status=400 reason=guarded name=iF-RaNgE
+scratch-server> status=400 reason=guarded name=iF-RaNgE
+scratch-server> status=400 reason=guarded name=iF-MaTcH
+scratch-server> status=400 reason=guarded name=iF-MaTcH
+scratch-server> status=400 reason=guarded name=iF-MaTcH
+scratch-server> status=400 reason=guarded name=iF-MaTcH
+scratch-server> status=400 reason=guarded name=iF-NoNe-mAtCh
+scratch-server> status=400 reason=guarded name=iF-NoNe-mAtCh
+scratch-server> status=400 reason=guarded name=iF-NoNe-mAtCh
+scratch-server> status=400 reason=guarded name=iF-NoNe-mAtCh
+scratch-server> status=400 reason=guarded name=iF-MoDiFiEd-sInCe
+scratch-server> status=400 reason=guarded name=iF-MoDiFiEd-sInCe
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=iF-MoDiFiEd-sInCe
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=iF-MoDiFiEd-sInCe
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=iF-UnMoDiFiEd-sInCe
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=iF-UnMoDiFiEd-sInCe
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=iF-UnMoDiFiEd-sInCe
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=iF-UnMoDiFiEd-sInCe
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=fOrWaRdEd
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=fOrWaRdEd
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=fOrWaRdEd
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=fOrWaRdEd
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=x-fOrWaRdEd-fOr
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=x-fOrWaRdEd-fOr
+scratch-server> status=400 reason=grammar
+scratch-server> test tls::test_provider::tests::tls_routes_and_safari ... ok
+scratch-server> status=400 reason=guarded name=x-fOrWaRdEd-fOr
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=x-fOrWaRdEd-fOr
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=x-fOrWaRdEd-hOsT
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=x-fOrWaRdEd-hOsT
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=x-fOrWaRdEd-hOsT
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=x-fOrWaRdEd-hOsT
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=x-fOrWaRdEd-pRoTo
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=x-fOrWaRdEd-pRoTo
+scratch-server> status=400 reason=guarded name=x-fOrWaRdEd-pRoTo
+scratch-server> status=400 reason=guarded name=x-fOrWaRdEd-pRoTo
+scratch-server> status=400 reason=guarded name=x-rEaL-Ip
+scratch-server> status=400 reason=guarded name=x-rEaL-Ip
+scratch-server> status=400 reason=guarded name=x-rEaL-Ip
+scratch-server> status=400 reason=guarded name=x-rEaL-Ip
+scratch-server> status=400 reason=guarded name=vIa
+scratch-server> status=400 reason=guarded name=vIa
+scratch-server> status=400 reason=guarded name=vIa
+scratch-server> status=400 reason=guarded name=vIa
+scratch-server> status=400 reason=guarded name=mAx-fOrWaRdS
+scratch-server> status=400 reason=guarded name=mAx-fOrWaRdS
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=mAx-fOrWaRdS
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=guarded name=mAx-fOrWaRdS
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=unknown_header name=DNT
+scratch-server> test tls::test_provider::tests::default_policy_browser_fixtures_and_sensitive_names ... ok
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=unknown_header name=Accept-Languages
+scratch-server> status=400 reason=unknown_header name=Refere
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Destination
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Users
+scratch-server> test dispatch_oracle::stage14_header_and_diagnostic_equivalence_100000_blocks ... ok
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Use
+scratch-server> status=400 reason=unknown_header name=sec-ch-ua-mobil
+scratch-server> status=400 reason=unknown_header name=Pragmas
+scratch-server> status=400 reason=unknown_header name=Pragm
+scratch-server> status=400 reason=hard_reject name=content-length
+scratch-server> status=400 reason=hard_reject name=TRANSFER-ENCODING
+scratch-server> status=400 reason=guarded name=cOoKiE
+scratch-server> test tls::test_provider::tests::malformed_tls_never_dispatches ... ok
+scratch-server> status=400 reason=unknown_header name=Pragmas
+scratch-server> status=400 reason=unknown_header name=Pragmas
+scratch-server> status=400 reason=unknown_header name=Pragmas
+scratch-server> status=400 reason=unknown_header name=Pragmas
+scratch-server> status=400 reason=unknown_header name=Pragm
+scratch-server> status=400 reason=unknown_header name=Pragm
+scratch-server> status=400 reason=unknown_header name=Pragm
+scratch-server> status=400 reason=unknown_header name=Pragm
+scratch-server> status=400 reason=too_many_headers
+scratch-server> status=400 reason=too_many_headers
+scratch-server> status=400 reason=too_many_headers
+scratch-server> status=400 reason=too_many_headers
+scratch-server> test tls::test_provider::tests::tls_case_and_count_boundaries ... ok
+scratch-server> test tls::test_provider::record_tests::stage15_unpad_equivalence_100000 ... ok
+scratch-server> test tls::test_provider::record_tests::stage15_inner_and_length_equivalence ... ok
+scratch-server> status=400 reason=slow
+scratch-server> status=400 reason=slow
+scratch-server> test tls::test_provider::tests::bertie_healthcheck_absolute_timeout ... ok
+scratch-server> test tls::test_provider::tests::bertie_signatures_are_canonical ... ok
+scratch-server> status=400 reason=slow
+scratch-server> status=400 reason=slow
+scratch-server> closed reason=idle
+scratch-server> closed reason=idle
+scratch-server> closed reason=idle
+scratch-server> test tls::test_provider::tests::idle_and_partial_deadlines_tcp_and_tls ... ok
+scratch-server> test tls::test_provider::tests::idle_handshake_budget_is_absolute ... ok
+scratch-server> closed reason=idle
+scratch-server> closed reason=idle
+scratch-server> test tls::test_provider::tests::stage16_request_deadlines_plain_and_tls ... ok
+scratch-server> 
+scratch-server> test result: ok. 31 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 38.23s
+scratch-server> 
+scratch-server>      Running unittests src/main.rs (target/aarch64-unknown-linux-gnu/release/deps/scratch_server-8063e89520801f61)
+scratch-server> 
+scratch-server> running 1 test
+scratch-server> test io_tests::stage16_port_unset_non_utf8_and_error ... ok
+scratch-server> 
+scratch-server> test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+scratch-server> 
+scratch-server>      Running tests/boundary.rs (target/aarch64-unknown-linux-gnu/release/deps/boundary-26656ac95e401ad3)
+scratch-server> 
+scratch-server> running 7 tests
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> test coalesced_body_and_pipeline_rejected ... ok
+scratch-server> test valid_requests_survive_fragmentation ... ok
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=unknown_header name=Accept-Languages
+scratch-server> status=400 reason=unknown_header name=Accept-Languages
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=unknown_header name=Accept-Languages
+scratch-server> status=400 reason=unknown_header name=Accept-Languages
+scratch-server> status=400 reason=unknown_header name=Refere
+scratch-server> status=400 reason=unknown_header name=Refere
+scratch-server> status=400 reason=unknown_header name=Refere
+scratch-server> status=400 reason=unknown_header name=Refere
+scratch-server> status=400 reason=guarded name=Cookie
+scratch-server> status=400 reason=guarded name=Cookie
+scratch-server> status=400 reason=guarded name=Cookie
+scratch-server> status=400 reason=guarded name=Cookie
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Destination
+scratch-server> test captured_safari_requests ... status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> ok
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Destination
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Destination
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Destination
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Users
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Users
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Users
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Users
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Use
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> test tcp_routes_work ... status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Use
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Use
+scratch-server> status=400 reason=unknown_header name=Sec-Fetch-Use
+scratch-server> ok
+scratch-server> status=400 reason=unknown_header name=sec-ch-ua-mobil
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=unknown_header name=sec-ch-ua-mobil
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=unknown_header name=sec-ch-ua-mobil
+scratch-server> status=400 reason=unknown_header name=sec-ch-ua-mobil
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=too_many_headers
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=unknown_header name=hosts
+scratch-server> status=400 reason=unknown_header name=hosts
+scratch-server> status=400 reason=unknown_header name=hosts
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=unknown_header name=X-Test
+scratch-server> status=400 reason=unknown_header name=X-Test
+scratch-server> status=400 reason=unknown_header name=X-Test
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=Content-Length
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=too_many_headers
+scratch-server> status=400 reason=hard_reject name=Content-Length
+scratch-server> status=400 reason=hard_reject name=Content-Length
+scratch-server> status=400 reason=hard_reject name=Transfer-Encoding
+scratch-server> status=400 reason=too_many_headers
+scratch-server> status=400 reason=hard_reject name=Transfer-Encoding
+scratch-server> status=400 reason=too_many_headers
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=Transfer-Encoding
+scratch-server> status=400 reason=unknown_header name=Host
+scratch-server> status=400 reason=unknown_header name=Host
+scratch-server> status=400 reason=unknown_header name=Host
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> test case_insensitive_names_and_header_count ... ok
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=duplicate name=Host
+scratch-server> status=400 reason=duplicate name=Host
+scratch-server> status=400 reason=duplicate name=Host
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=hard_reject name=content-length
+scratch-server> status=400 reason=hard_reject name=content-length
+scratch-server> status=400 reason=hard_reject name=content-length
+scratch-server> status=400 reason=hard_reject name=content-length
+scratch-server> status=400 reason=hard_reject name=CONTENT-LENGTH
+scratch-server> status=400 reason=hard_reject name=CONTENT-LENGTH
+scratch-server> status=400 reason=hard_reject name=CONTENT-LENGTH
+scratch-server> status=400 reason=hard_reject name=CONTENT-LENGTH
+scratch-server> status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+scratch-server> status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+scratch-server> status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+scratch-server> status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+scratch-server> status=400 reason=hard_reject name=transfer-encoding
+scratch-server> status=400 reason=hard_reject name=transfer-encoding
+scratch-server> status=400 reason=hard_reject name=transfer-encoding
+scratch-server> status=400 reason=hard_reject name=transfer-encoding
+scratch-server> status=400 reason=hard_reject name=TRANSFER-ENCODING
+scratch-server> status=400 reason=hard_reject name=TRANSFER-ENCODING
+scratch-server> status=400 reason=hard_reject name=TRANSFER-ENCODING
+scratch-server> status=400 reason=hard_reject name=TRANSFER-ENCODING
+scratch-server> status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+scratch-server> status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+scratch-server> status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+scratch-server> status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+scratch-server> status=400 reason=guarded name=cookie
+scratch-server> status=400 reason=guarded name=cookie
+scratch-server> status=400 reason=guarded name=cookie
+scratch-server> status=400 reason=guarded name=cookie
+scratch-server> status=400 reason=guarded name=COOKIE
+scratch-server> status=400 reason=guarded name=COOKIE
+scratch-server> status=400 reason=guarded name=COOKIE
+scratch-server> status=400 reason=guarded name=COOKIE
+scratch-server> status=400 reason=guarded name=cOoKiE
+scratch-server> status=400 reason=guarded name=cOoKiE
+scratch-server> status=400 reason=guarded name=cOoKiE
+scratch-server> status=400 reason=guarded name=cOoKiE
+scratch-server> status=400 reason=unknown_header name=sec-fetch-users
+scratch-server> status=400 reason=unknown_header name=sec-fetch-users
+scratch-server> status=400 reason=unknown_header name=sec-fetch-users
+scratch-server> status=400 reason=unknown_header name=sec-fetch-users
+scratch-server> status=400 reason=unknown_header name=SEC-FETCH-USERS
+scratch-server> status=400 reason=unknown_header name=SEC-FETCH-USERS
+scratch-server> status=400 reason=unknown_header name=SEC-FETCH-USERS
+scratch-server> status=400 reason=unknown_header name=SEC-FETCH-USERS
+scratch-server> status=400 reason=unknown_header name=sEc-fEtCh-uSeRs
+scratch-server> status=400 reason=unknown_header name=sEc-fEtCh-uSeRs
+scratch-server> status=400 reason=unknown_header name=sEc-fEtCh-uSeRs
+scratch-server> status=400 reason=unknown_header name=sEc-fEtCh-uSeRs
+scratch-server> status=400 reason=unknown_header name=sec-fetch-
+scratch-server> status=400 reason=unknown_header name=sec-fetch-
+scratch-server> status=400 reason=unknown_header name=sec-fetch-
+scratch-server> status=400 reason=unknown_header name=sec-fetch-
+scratch-server> status=400 reason=unknown_header name=SEC-FETCH-
+scratch-server> status=400 reason=unknown_header name=SEC-FETCH-
+scratch-server> status=400 reason=unknown_header name=SEC-FETCH-
+scratch-server> status=400 reason=unknown_header name=SEC-FETCH-
+scratch-server> status=400 reason=unknown_header name=sEc-fEtCh-
+scratch-server> status=400 reason=unknown_header name=sEc-fEtCh-
+scratch-server> status=400 reason=unknown_header name=sEc-fEtCh-
+scratch-server> status=400 reason=unknown_header name=sEc-fEtCh-
+scratch-server> status=400 reason=unknown_header name=sec-ch-ua-mobil
+scratch-server> status=400 reason=unknown_header name=sec-ch-ua-mobil
+scratch-server> status=400 reason=unknown_header name=sec-ch-ua-mobil
+scratch-server> status=400 reason=unknown_header name=sec-ch-ua-mobil
+scratch-server> status=400 reason=unknown_header name=SEC-CH-UA-MOBIL
+scratch-server> status=400 reason=unknown_header name=SEC-CH-UA-MOBIL
+scratch-server> status=400 reason=unknown_header name=SEC-CH-UA-MOBIL
+scratch-server> status=400 reason=unknown_header name=SEC-CH-UA-MOBIL
+scratch-server> status=400 reason=unknown_header name=sEc-cH-Ua-mObIl
+scratch-server> status=400 reason=unknown_header name=sEc-cH-Ua-mObIl
+scratch-server> status=400 reason=unknown_header name=sEc-cH-Ua-mObIl
+scratch-server> status=400 reason=unknown_header name=sEc-cH-Ua-mObIl
+scratch-server> status=400 reason=unknown_header name=pragmas
+scratch-server> status=400 reason=unknown_header name=pragmas
+scratch-server> status=400 reason=unknown_header name=pragmas
+scratch-server> status=400 reason=unknown_header name=pragmas
+scratch-server> status=400 reason=unknown_header name=PRAGMAS
+scratch-server> status=400 reason=unknown_header name=PRAGMAS
+scratch-server> status=400 reason=unknown_header name=PRAGMAS
+scratch-server> status=400 reason=unknown_header name=PRAGMAS
+scratch-server> status=400 reason=unknown_header name=pRaGmAs
+scratch-server> status=400 reason=unknown_header name=pRaGmAs
+scratch-server> status=400 reason=unknown_header name=pRaGmAs
+scratch-server> status=400 reason=unknown_header name=pRaGmAs
+scratch-server> status=400 reason=unknown_header name=pragm
+scratch-server> status=400 reason=unknown_header name=pragm
+scratch-server> status=400 reason=unknown_header name=pragm
+scratch-server> status=400 reason=unknown_header name=pragm
+scratch-server> status=400 reason=unknown_header name=PRAGM
+scratch-server> status=400 reason=unknown_header name=PRAGM
+scratch-server> status=400 reason=unknown_header name=PRAGM
+scratch-server> status=400 reason=unknown_header name=PRAGM
+scratch-server> status=400 reason=unknown_header name=pRaGm
+scratch-server> status=400 reason=unknown_header name=pRaGm
+scratch-server> status=400 reason=unknown_header name=pRaGm
+scratch-server> status=400 reason=unknown_header name=pRaGm
+scratch-server> test whitelist_rejection_boundaries ... ok
+scratch-server> status=400 reason=size
+scratch-server> status=400 reason=size
+scratch-server> status=400 reason=size
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> test corpus_never_reaches_handler ... ok
+scratch-server> 
+scratch-server> test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+scratch-server> 
+scratch-server>      Running tests/differential.rs (target/aarch64-unknown-linux-gnu/release/deps/differential-09c721227ef36be7)
+scratch-server> 
+scratch-server> running 4 tests
+scratch-server> test duplicates_reject_for_every_policy ... ok
+scratch-server> test grammar_boundaries_and_regressions ... ok
+scratch-server> test fifty_thousand_mutated_or_arbitrary ... ok
+scratch-server> test fifty_thousand_inside_subset ... ok
+scratch-server> 
+scratch-server> test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.50s
+scratch-server> 
+scratch-server>      Running tests/dispatch.rs (target/aarch64-unknown-linux-gnu/release/deps/dispatch-6a9aa1c4b7a0572c)
+scratch-server> 
+scratch-server> running 2 tests
+scratch-server> test plans_never_respond_or_increment_except_as_specified ... ok
+scratch-server> test shell_routes_get_and_head_with_exactly_one_handler_call ... ok
+scratch-server> 
+scratch-server> test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+scratch-server> 
+scratch-server>      Running tests/intent.rs (target/aarch64-unknown-linux-gnu/release/deps/intent-cd3c0163241d62ff)
+scratch-server> 
+scratch-server> running 3 tests
+scratch-server> test shipped_config_intent ... ok
+scratch-server> test attack_intent ... ok
+scratch-server> test traversal_paths_are_accepted_and_get_404 ... ok
+scratch-server> 
+scratch-server> test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+scratch-server> 
+scratch-server>      Running tests/policy.rs (target/aarch64-unknown-linux-gnu/release/deps/policy-2ffb7ea8abb8b502)
+scratch-server> 
+scratch-server> running 3 tests
+scratch-server> test defaults_guarded_overrides_token_and_count_boundaries ... ok
+scratch-server> test malformed_configs_fail_before_bind_or_tls_load ... ok
+scratch-server> test ten_thousand_generated_configs_cannot_loosen_hard_reject ... ok
+scratch-server> 
+scratch-server> test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+scratch-server> 
+scratch-server>      Running tests/stage16_admission.rs (target/aarch64-unknown-linux-gnu/release/deps/stage16_admission-e3b9a100191652fc)
+scratch-server> 
+scratch-server> running 3 tests
+scratch-server> test stage16_admission_equivalence_0_through_200 ... ok
+scratch-server> test stage16_atomic_admission_and_release ... ok
+scratch-server> test stage16_admission_max_exposes_old_overflow ... ok
+scratch-server> 
+scratch-server> test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+scratch-server> 
+scratch-server>      Running tests/transport.rs (target/aarch64-unknown-linux-gnu/release/deps/transport-f1af6a969151e35f)
+scratch-server> 
+scratch-server> running 4 tests
+scratch-server> test aead_helpers_match_rustls_and_withhold_failed_plaintext ... ok
+scratch-server> closed reason=idle
+scratch-server> status=400 reason=slow
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> status=400 reason=grammar
+scratch-server> test core_classifies_events_and_absorbs_every_terminal_state ... ok
+scratch-server> status=400 reason=size
+scratch-server> test shell_obeys_event_sequences_and_stops_after_terminal_action ... ok
+scratch-server> test response_lengths_head_and_arbitrary_body_cannot_change_headers ... ok
+scratch-server> 
+scratch-server> test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+scratch-server> 
+scratch-server>    Doc-tests scratch_server
+scratch-server> 
+scratch-server> running 0 tests
+scratch-server> 
+scratch-server> test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+scratch-server> 
+scratch-server> Finished cargoCheckHook
+scratch-server> checkPhase completed in 1 minutes 10 seconds
+scratch-server> Running phase: installPhase
+scratch-server> Executing cargoInstallHook
+scratch-server> Finished cargoInstallHook
+scratch-server> Running phase: fixupPhase
+scratch-server> shrinking RPATHs of ELF executables and libraries in /nix/store/wncdzg378wqikgp4gyrfbfpycaf3p5vh-scratch-server-0.1.0
+scratch-server> shrinking /nix/store/wncdzg378wqikgp4gyrfbfpycaf3p5vh-scratch-server-0.1.0/bin/scratch-server
+scratch-server> checking for references to /nix/var/nix/builds/nix-1-3659755826/ in /nix/store/wncdzg378wqikgp4gyrfbfpycaf3p5vh-scratch-server-0.1.0...
+scratch-server> patching script interpreter paths in /nix/store/wncdzg378wqikgp4gyrfbfpycaf3p5vh-scratch-server-0.1.0
+scratch-server> stripping (with command strip and flags -S -p) in /nix/store/wncdzg378wqikgp4gyrfbfpycaf3p5vh-scratch-server-0.1.0/bin
+all checks passed!
+warning: The check omitted these incompatible systems: aarch64-darwin, x86_64-linux
+Use '--all-systems' to check all.
+exit=0

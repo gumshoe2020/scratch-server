@@ -1290,3 +1290,45 @@ run would not change it.
 Not a bertie change and not unreproducible CI: STOP/ESCALATION does not apply. Flag for bertie
 (not done here, out of scope): this VC relies on implicit query splitting
 (Warning 349) and is fragile across builds. A robust fix would belong in bertie's source.
+
+### 2026-12-02 22:25 EST — M3: receipt uses bertie CI's F* binary; nix build .#coverage exits 0
+Change (nix/coverage.nix, new nix/fstar-release.nix):
+- nix/fstar-release.nix fetches the exact tarball bertie CI installs
+  (fstar-v2025.10.06-Linux-x86_64.tar.gz, sha256 940c187d..., matching bertie-toolchain's ledger)
+  and unpacks it with the same `--strip-components=2`. The only change is patchelf: the loader and
+  rpath of fstar.exe and the bundled z3 now point at x86_64 glibc, gmp and libstdc++ from
+  nixpkgs, which are cache-substituted, not built. F* then finds its own bundled Z3
+  (lib/fstar/z3-4.13.3) before the Nix z3 on PATH, as in CI.
+- On Linux the receipt's `verify` prepends that bin/ to PATH. It first checks
+  `fstar.exe --version` for platform=Linux_x86_64 and commit=7b347386...; under set -e a missing
+  emulator or a wrong binary fails the receipt (fails closed). Darwin is unchanged
+  (source-built F*, untested here).
+- Requirement: an aarch64-linux builder needs x86_64 binfmt emulation, as the Docker VM provides.
+  On x86_64-linux the binaries run natively.
+- No F* option, rlimit, module list or bertie file changed. verify-fstar.py is bertie's own,
+  run unmodified. hax extraction still uses Nix's native hax 5ccf89d, as in CI (CI also uses Nix hax).
+**F* single-job enforcement:** nix/coverage.nix passes `fstarJobs = 1` to formal-coverage's
+coverageTotals, which then exports FSTAR_JOBS=1 to verify-fstar.py (its ThreadPoolExecutor
+max_workers). This lives in the receipt derivation, so it holds for every `nix build .#coverage`
+regardless of nix --cores. The build log confirms it: modules finish strictly in MODULES order.
+Result: a clean `nix build .#coverage -L` exits 0. This was a new receipt derivation, rebuilt in
+full (allowSubstitutes = false). Receipt
+/nix/store/bbss087731jyj86y7l8vkhk2jbixcyf2-coverage-totals-bertie-tls-1362c095cc88, verify.exit 0,
+all 22 modules "exit 0" (dev/logs/bertie1362-m3-build-summary.txt); coverage output
+/nix/store/47fs37nawp4ljspw7g8ijxkkwh3gcxs1-scratch-server-coverage.
+bertie-tls totals from the receipt (totals.json, kit 1.13.0, target aarch64-unknown-linux-gnu):
+**proven 4,286 / tested 215 / trusted 159 / unverified 444, total 5,104 measured lines**
+(proven 83.97%; report.md: proven-extracted 83.97%, tested 4.21%, trusted 3.12%,
+unverified 8.70%). Evidence line: "hax-fstar receipt accepted, 191 verified files, 347 credited
+units". This is my own measurement, and it agrees with the unconfirmed figure Andrew had seen.
+
+### 2026-12-02 22:30 EST — M4: regression
+- `cargo test --locked` (native, host): 58 passed, 0 failed, 1 ignored, exit 0.
+- `nix flake check -L`: "all checks passed!", exit 0 (aarch64-linux; Nix omitted aarch64-darwin
+  and x86_64-linux as incompatible, so those are not claimed). No comparison with main needed.
+  Log: dev/logs/bertie1362-flake-check.log.
+- Housekeeping choices: committed the prompt and logs. Of the 880 KB coverage build log I kept a
+  filtered excerpt. Added `dev/logs/codex-*.log` (operator and agent transcripts, one of them live)
+  to .gitignore instead of committing them. No push, no PR, no Docker use beyond nixrun.sh's
+  `docker run --rm`. Containers on 8099/8199 untouched.
+- Memory/diary tools (cc-memory, cc-graph) are not available in this session; no diary entry filed.

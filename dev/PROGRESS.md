@@ -339,3 +339,18 @@ or release acceptance. Final documentation-only receipts are recorded here; no p
   Z3 fail the check. Bertie CI's x86_64 release F* (OCaml 4.14.2) plus its bundled Z3 pass it (exit 0)
   on the identical extraction and command. Versions, options and module order match. The VC is
   marginal even in CI (Warning 349, split retry).
+- M3: complete — nix/coverage.nix runs bertie's verify-fstar.py with bertie CI's own F* binary:
+  the v2025.10.06 Linux-x86_64 release plus its bundled Z3 (nix/fstar-release.nix, patchelf only,
+  version and commit checked, fails closed). `fstarJobs = 1` enforces single-job F*. A clean
+  `nix build .#coverage` exits 0 with 22/22 F* modules verified. bertie-tls receipt:
+  proven 4,286 / tested 215 / trusted 159 / unverified 444 of 5,104 lines (83.97%).
+- M4: complete — cargo test 58 passed / 0 failed / 1 ignored; `nix flake check` passes (aarch64-linux).
+
+DONE (M1-M4). The Nix coverage receipt failed on bertie-tls 1362c09's Tls13formats.Rfc8446_spec
+with Error 19 "Assertion failed" at Rfc8446_spec.fst(1608,3-1622,72). The cause was not versions,
+options or memory. Nix's aarch64 F* (an OCaml 5.3.0 source build of the same commit 7b347386) and
+Nix's aarch64 Z3 4.13.3 fail a VC that bertie CI's x86_64 release F* and bundled Z3 prove, on the
+identical extraction and command. The VC is marginal even there: it passes only through F*'s
+automatic query splitting (Warning 349), which is worth flagging to bertie. The receipt now uses
+exactly CI's F* binary, run under the Docker VM's x86_64 emulation, single-job, with no proof,
+option or bertie change. nix build .#coverage, nix flake check and cargo test pass.

@@ -8,13 +8,22 @@ let
   locked = lib.findSingle (p: p.name == "bertie-tls") null null lock.package;
   rev = lib.last (lib.splitString "#" locked.source);
   src = builtins.fetchGit { url = dep.git; inherit rev; submodules = true; };
+  # Bertie CI's F* binary and bundled Z3 (nix/fstar-release.nix). Darwin keeps the source build.
+  fstarRelease = pkgs.callPackage ./fstar-release.nix { };
+  useCiFstar = ''
+    export PATH=${fstarRelease}/bin:$PATH
+    fstar.exe --version | grep -qx 'platform=Linux_x86_64'
+    fstar.exe --version | grep -qx 'commit=7b347386330d0e5a331a220535b6f15288903234'
+  '';
   receipt = formal-coverage.lib.${system}.coverageTotals ({
     inherit src rev;
     package = locked.name;
     url = dep.git;
     features = dep.features ++ lib.optional (dep.default-features or true) "default";
     cargoHash = "sha256-prsKK4PZoeu4juQI2oZehFoioo1bS6EiCN2PhXhkkhs=";
-    verify = "python3 scripts/verify-fstar.py";
+    verify = lib.optionalString pkgs.stdenv.hostPlatform.isLinux useCiFstar + "python3 scripts/verify-fstar.py";
+    # One F* process at a time: parallel jobs exhaust the 8 GB Docker VM (signal 9).
+    fstarJobs = 1;
     reportArgs = [ "--fstar-log" "target/ci-logs/fstar/fstar.log" ];
   } // receiptArgs);
   source = lib.fileset.toSource {
