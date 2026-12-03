@@ -42,7 +42,7 @@ source = "git+https://github.com/gumshoe2020/bertie-tls?rev=1362c095cc88e5b06dab
 dependencies = [
  "hax-lib 0.4.2",
  "libcrux-chacha20poly1305 0.0.9",
- "libcrux-ecdsa 0.0.10",
+ "libcrux-ecdsa",
  "libcrux-hkdf 0.0.3",
  "libcrux-hmac 0.0.3",
  "libcrux-kem",
@@ -677,17 +677,6 @@ dependencies = [
  "libcrux-p256 0.0.9",
  "rand 0.10.3",
  "tls_codec",
-]
-
-[[package]]
-name = "libcrux-ecdsa"
-version = "0.0.9"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "71554ed1831885ed1c972993cd022ef17dcb5eeb0560610326a6a268c0ed02b9"
-dependencies = [
- "libcrux-p256 0.0.9",
- "libcrux-sha2 0.0.9",
- "rand 0.10.3",
 ]
 
 [[package]]
@@ -1454,7 +1443,7 @@ dependencies = [
  "httparse",
  "libcrux-chacha20poly1305 0.0.10",
  "libcrux-curve25519",
- "libcrux-ecdsa 0.0.9",
+ "libcrux-ecdsa",
  "libcrux-hkdf 0.0.9",
  "libcrux-hmac 0.0.9",
  "libcrux-secrets 0.0.7",

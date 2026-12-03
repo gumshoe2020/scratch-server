@@ -34,7 +34,7 @@ libcrux-sha2 = "=0.0.9"
 libcrux-hmac = "=0.0.9"
 libcrux-hkdf = "=0.0.9"
 libcrux-secrets = "=0.0.7"
-libcrux-ecdsa = { version = "=0.0.9", default-features = false, features = ["rand"] }
+libcrux-ecdsa = { version = "=0.0.10", default-features = false, features = ["rand"] }
 rand_core = "0.10"
 pkcs8 = { version = "0.10", features = ["alloc"] }
 sec1 = "0.7"
