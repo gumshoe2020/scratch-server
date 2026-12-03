@@ -15,11 +15,11 @@ def endpoint(report, thresholds):
     totals = report["shipped_tree"]["total"]
     counts = [totals[key] for key in ("proven", "tested", "trusted", "unverified")]
     if any(type(count) is not int or count < 0 for count in counts) or not sum(counts):
-        raise ValueError("expected nonnegative shipped line counts and a positive total")
+        raise ValueError("expected nonnegative total line counts and a positive total")
     percentage = 100 * totals["proven"] / sum(counts)
     colors = ("brightgreen", "green", "yellow", "orange")
     color = next((c for floor, c in zip(thresholds, colors) if percentage >= floor), "red")
-    return dict(schemaVersion=1, label="shipped proven", message=f"{percentage:.2f}%", color=color)
+    return dict(schemaVersion=1, label="total proven", message=f"{percentage:.2f}%", color=color)
 
 
 def main():
@@ -33,7 +33,7 @@ def main():
         badge = endpoint(report, config.get("proven_thresholds", [90, 75, 50, 25]))
         args.output.write_text(json.dumps(badge) + "\n")
     except (ValueError, OSError, KeyError, TypeError) as exc:
-        parser.exit(1, f"shipped badge: {exc}\n")
+        parser.exit(1, f"total badge: {exc}\n")
     print(badge["message"])
 
 

@@ -1,4 +1,4 @@
-name: Shipped coverage
+name: Total coverage
 on:
   schedule:
     - cron: '7 7 * * *'
@@ -7,7 +7,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: shipped-coverage-${{ github.ref }}
+  group: total-coverage-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -22,11 +22,11 @@ jobs:
           persist-credentials: false
       - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31
       - run: nix build .#coverage -L
-      - name: Generate shipped endpoint
+      - name: Generate total endpoint
         id: badge
         run: |
-          python3 scripts/shipped-badge.py result shipped.json
-          echo "endpoint=$(cat shipped.json)" >> "$GITHUB_OUTPUT"
+          python3 scripts/total-badge.py result total.json
+          echo "endpoint=$(cat total.json)" >> "$GITHUB_OUTPUT"
 
   publish:
     needs: coverage
@@ -36,29 +36,29 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Publish shipped.json
+      - name: Publish total.json
         env:
           GH_TOKEN: ${{ github.token }}
           ENDPOINT: ${{ needs.coverage.outputs.endpoint }}
         run: |
           set -euo pipefail
           cd "$(mktemp -d)"
-          git init -q -b shipped-badge
+          git init -q -b total-badge
           git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
           auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
           echo "::add-mask::$auth"
           export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraHeader
           export GIT_CONFIG_VALUE_0="Authorization: Basic $auth"
-          ref=refs/heads/shipped-badge
+          ref=refs/heads/total-badge
           existing=$(git ls-remote --refs origin "$ref")
           if [[ -n "$existing" ]]; then
             git fetch --no-tags --depth=1 origin "$ref"
             git reset --hard FETCH_HEAD
           fi
-          printf '%s\n' "$ENDPOINT" | jq -ce 'select(.schemaVersion == 1 and .label == "shipped proven")' > shipped.json
-          git add -- shipped.json
+          printf '%s\n' "$ENDPOINT" | jq -ce 'select(.schemaVersion == 1 and .label == "total proven")' > total.json
+          git add -- total.json
           if ! git diff --cached --quiet; then
             git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com \
-              commit -qm "Update shipped coverage badge"
+              commit -qm "Update total coverage badge"
             git push origin "HEAD:$ref"
           fi

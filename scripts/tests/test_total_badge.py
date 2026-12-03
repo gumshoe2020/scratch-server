@@ -8,25 +8,25 @@ import unittest
 HERE = Path(__file__).resolve().parent
 
 
-class ShippedBadge(unittest.TestCase):
+class TotalBadge(unittest.TestCase):
     def invoke(self, directory):
-        return subprocess.run([sys.executable, HERE.parent / "shipped-badge.py",
+        return subprocess.run([sys.executable, HERE.parent / "total-badge.py",
                                directory, directory / "badge.json"], capture_output=True, text=True)
 
-    def test_real_shipped_counts(self):
+    def test_real_total_counts(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            (root / "report.json").write_bytes((HERE / "fixtures/shipped-report.json").read_bytes())
+            (root / "report.json").write_bytes((HERE / "fixtures/total-report.json").read_bytes())
             result = self.invoke(root)
             self.assertEqual(result.returncode, 0, result.stderr)
             self.assertEqual(result.stdout.strip(), "2.23%")
             self.assertEqual(json.loads((root / "badge.json").read_text()),
-                             dict(schemaVersion=1, label="shipped proven", message="2.23%", color="red"))
+                             dict(schemaVersion=1, label="total proven", message="2.23%", color="red"))
 
     def test_code_outside_shipped_tree_refuses(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            report = json.loads((HERE / "fixtures/shipped-report.json").read_text())
+            report = json.loads((HERE / "fixtures/total-report.json").read_text())
             report["summary"]["all"]["everything_else"]["sloc"] = 10
             (root / "report.json").write_text(json.dumps(report))
             result = self.invoke(root)
