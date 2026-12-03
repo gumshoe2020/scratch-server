@@ -23,6 +23,17 @@ class ShippedBadge(unittest.TestCase):
             self.assertEqual(json.loads((root / "badge.json").read_text()),
                              dict(schemaVersion=1, label="shipped proven", message="2.23%", color="red"))
 
+    def test_code_outside_shipped_tree_refuses(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            report = json.loads((HERE / "fixtures/shipped-report.json").read_text())
+            report["summary"]["all"]["everything_else"]["sloc"] = 10
+            (root / "report.json").write_text(json.dumps(report))
+            result = self.invoke(root)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("outside the shipped tree", result.stderr)
+            self.assertFalse((root / "badge.json").exists())
+
     def test_missing_inputs_leave_previous_badge(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

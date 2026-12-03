@@ -7,6 +7,11 @@ CONFIG = Path(__file__).resolve().parents[1] / "coverage" / "ci.json"
 
 
 def endpoint(report, thresholds):
+    # The badge claims all runtime code. The shipped tree counts only code classified
+    # security-relevant, so refuse to publish if anything was classified otherwise.
+    every = report["summary"]["all"]
+    if every["everything_else"]["sloc"] or any(every[k]["unknown_dependency_sizes"] for k in every):
+        raise ValueError("some runtime code is outside the shipped tree or unsized")
     totals = report["shipped_tree"]["total"]
     counts = [totals[key] for key in ("proven", "tested", "trusted", "unverified")]
     if any(type(count) is not int or count < 0 for count in counts) or not sum(counts):
