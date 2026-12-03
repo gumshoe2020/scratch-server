@@ -26,7 +26,7 @@ jobs:
         run: |
           mkdir -p logs
           ./verification/verify.sh > logs/proofs.log 2>&1 || { tail -n 40 logs/proofs.log; exit 1; }
-      - uses: gumshoe2020/formal-coverage/.github/actions/coverage@fa8b82130fe547eac8ca98da2d8b5e156a36b329 # v1.14.0
+      - uses: gumshoe2020/formal-coverage/.github/actions/coverage@610454605f50c8590091c0d075761af05dc36908 # v1.14.1
         with:
           enforce-ratchet: 'true'
           workspace: '.'
@@ -43,7 +43,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: gumshoe2020/formal-coverage/.github/actions/publish-badges@fa8b82130fe547eac8ca98da2d8b5e156a36b329 # v1.14.0
+      - uses: gumshoe2020/formal-coverage/.github/actions/publish-badges@610454605f50c8590091c0d075761af05dc36908 # v1.14.1
         with:
           artifact-name: coverage-badges
           coverage-result: ${{ needs.coverage.result }}
