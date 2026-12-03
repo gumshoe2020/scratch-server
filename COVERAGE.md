@@ -33,11 +33,11 @@ conservative default, not an assessment of these proofs.
 
 | Security runtime | Lines | Share |
 | --- | ---: | ---: |
-| proven | 887 | 64.93% |
-| tested | 215 | 15.74% |
-| unverified | 264 | 19.33% |
+| proven | 887 | 65.03% |
+| tested | 213 | 15.62% |
+| unverified | 264 | 19.35% |
 
-Total: **1366** first-party security runtime SLoC. Proven includes explicitly labelled
+Total: **1364** first-party security runtime SLoC. Proven includes explicitly labelled
 `proven-extracted` hax credit (0 lines); Verus proven: 887 lines.
 
 Proof-to-code ratio: **6.40** (5677 proof SLoC / 887 proven + proven-extracted runtime SLoC); informational, never blocking.
