@@ -1,0 +1,22 @@
+{
+  "shipped_tree": {
+    "total": {
+      "proven": 5173,
+      "tested": 428,
+      "trusted": 159,
+      "unverified": 226710
+    }
+  },
+  "summary": {
+    "all": {
+      "security_relevant": {
+        "sloc": 232470,
+        "unknown_dependency_sizes": 0
+      },
+      "everything_else": {
+        "sloc": 0,
+        "unknown_dependency_sizes": 0
+      }
+    }
+  }
+}

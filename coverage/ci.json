@@ -2,14 +2,12 @@
   "schema": 1,
   "badges": [
     "proven",
-    "tested",
     "unverified",
     "proof-ratio",
     "ratchet"
   ],
   "labels": {
     "proven": "proven",
-    "tested": "tested",
     "unverified": "unverified",
     "proof-ratio": "proof/code",
     "ratchet": "ratchet"
