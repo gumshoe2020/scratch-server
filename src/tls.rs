@@ -2,7 +2,6 @@
 use bertie_tls::{server::ServerDB, tls13crypto::*, tls13utils::AppData, Server, TLSkeyscheduler};
 use p256::pkcs8::DecodePrivateKey;
 use std::{
-    collections::HashMap,
     io::{self, Read, Write},
     path::Path,
     sync::Arc,
@@ -93,9 +92,7 @@ impl<S: Read + Write> BertieStream<S> {
             config.key.as_slice().into(),
             None,
         );
-        let mut ks = TLSkeyscheduler {
-            keys: HashMap::new(),
-        };
+        let mut ks = TLSkeyscheduler::new();
         let (sh, sf, state) = Server::accept(
             algorithms(choice.group)?,
             db,

@@ -13,7 +13,7 @@ let
     package = locked.name;
     url = dep.git;
     features = dep.features ++ lib.optional (dep.default-features or true) "default";
-    cargoHash = "sha256-a1xBSkY5iNzsWEbWjqyz6AVjXeRivbHKQvShzcP2zzo=";
+    cargoHash = "sha256-prsKK4PZoeu4juQI2oZehFoioo1bS6EiCN2PhXhkkhs=";
     verify = "python3 scripts/verify-fstar.py";
     reportArgs = [ "--fstar-log" "target/ci-logs/fstar/fstar.log" ];
   } // receiptArgs);
