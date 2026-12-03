@@ -1217,3 +1217,76 @@ README; E3 records are staged separately and README-only final commit follows.
 No formal-coverage executable/new percentage, x86_64 server or physical-browser
 claim. Independent acceptance remains Andrew/Dudley's. Memory diary tools are
 unavailable. No push, external message, hook bypass or pre-existing service change.
+
+## Bertie 1362c09 — Nix receipt fails on Tls13formats.Rfc8446_spec (dev/CODEX_PROMPT-bertie1362.md)
+
+Run by Claude Code (claude-opus-5-5) in place of Codex (out of usage). Worktree
+~/src/scratch-bertie-1362c09, branch deps/bertie-1362c09, starting at d111a48.
+
+### 2026-12-02 ~21:10 EST — setup facts (evidence gathered before any F* run)
+- scratch-server's receipt is formal-coverage d440e29 `lib.coverageTotals`
+  (nix/coverage-totals.nix in that flake). It puts hax 5ccf89d's `hax` and `fstar` packages
+  plus `fstarZ3` (the F* flake's z3-4.13.3) on PATH and runs our `verify` string. F* and Z3
+  are therefore built from source by Nix, for aarch64-linux (Docker VM on Apple silicon).
+- That function takes `fstarJobs`; when it is unset, FSTAR_JOBS = NIX_BUILD_CORES, and the
+  container reports `cores = 0`, so the default was 12 parallel F* jobs (nproc 12, 7.9 GB RAM),
+  which explains the earlier signal-9 kill. nix/coverage.nix did not set it.
+- Bertie CI at 1362c09 (.github/workflows/hax.yml, coverage.yml, actions/setup-hax):
+  ubuntu-latest (x86_64), the prebuilt F* release v2025.10.06 Linux-x86_64 tarball
+  (with its bundled Z3 4.13.3), hax 5ccf89d built by Nix, `FSTAR_JOBS=$(nproc)`.
+  verify-fstar.py passes F* no options except the six `--include`s. The module's own options
+  come from #push-options in the extraction (--z3rlimit 30..80, --fuel 1).
+- Same F* source on both sides: the release prints commit=7b347386... and
+  formal-coverage's flake.lock pins fstar 7b347386.... Same Z3 version (4.13.3), same hax.
+  Different: CPU architecture (x86_64 vs aarch64) and binaries (upstream release built with
+  OCaml 4.14.2 plus upstream Z3 binary vs Nix source builds).
+- Every recorded pass of this module was on x86_64: bertie CI, and bertie's local
+  reproduction, which runs F* in `fc-verify-fstar-amd64:v17` with `--platform linux/amd64`.
+  scratch-server's Nix is its first aarch64 run.
+- x86_64 ELF executes inside the nixrun container (kernel binfmt, Docker VM emulation);
+  the Nix sandbox is off (`sandbox = false`). The release tarball sha256 940c187d...
+  matches ~/src/bertie-toolchain/downloads/fstar.tar.gz and downloads.sha256.
+- Native `cargo test --locked` on this branch: 58 passed, 0 failed, 1 ignored, exit 0
+  (dev/logs/bertie1362-cargo-test.txt).
+
+### Diagnostic run (M1 + M2 evidence in one F* run)
+dev/diag/bertie1362-fstar-diag.nix builds the same receipt as nix/coverage.nix with
+`fstarJobs = 1`, and keeps every F* log, the tool versions and the evidence JSON in
+$out/diag. It then re-runs each failed module with the identical command and extraction
+under the CI toolchain: the release tarball, patchelf'd to x86_64 glibc/gmp/libstdc++ from
+the binary cache. It is a diagnostic only, never the receipt. Chose one run over two to
+save 20-40 minutes.
+
+### 2026-12-02 21:35 EST — M1: the F* error (dev/logs/bertie1362-rfc8446-fstar.txt)
+Diagnostic receipt /nix/store/jpx9d9kbj5jf4nnafz8ahq2qagiwl9xy-coverage-totals-bertie-tls-1362c095cc88,
+FSTAR_JOBS=1, verify.exit 1. 21/22 modules pass, as before. Rfc8446_spec, verbatim:
+  * Error 19 at fresh/Bertie_tls.Tls13formats.Rfc8446_spec.fst(1608,3-1622,72):
+    - Assertion failed
+    - Also see: fresh/Bertie_tls.Tls13formats.Rfc8446_spec.fst(1622,4-1622,10)
+    - Other related locations: .../ulib/Prims.fst(449,83-449,96)
+  1 error was reported
+Command (cwd target/ci-logs/fstar): fstar.exe --include libs/rust_primitives --include
+libs/core --include libs/hax-lib --include libs/libcrux-models --include libs/hacl-specs
+--include fresh fresh/Bertie_tls.Tls13formats.Rfc8446_spec.fst. That is the same argv as bertie CI,
+with no extra options. Single-job F* still fails, so memory and parallelism are ruled out.
+
+### 2026-12-02 21:35 EST — M2: cause = the F*/Z3 binaries, not versions or options
+Both toolchains ran the same extraction (sha256 dcb68251...), the same argv and the same
+module #push-options:
+- scratch-server Nix: fstar.exe from hax's flake, a source build of commit 7b347386 with
+  **OCaml 5.3.0** for **aarch64** (prints "2025.10.06~dev", commit=unset), and Z3 4.13.3
+  built by Nix for aarch64 (fstar-z3-4.13.3, found on PATH as z3-4.13.3). Result: exit 1,
+  Error 19 above.
+- bertie CI: the upstream release fstar-v2025.10.06-Linux-x86_64 (**OCaml 4.14.2**, x86_64,
+  commit=7b347386) with its bundled x86_64 Z3 4.13.3, which F* locates in lib/fstar/z3-4.13.3
+  before PATH (FStarC.Find.Z3.do_locate_z3: --smt, then lib, then z3-VER on PATH, then z3).
+  Result in the same build: exit 0, "Verified module", 187 s under emulation.
+Swapping only the binaries changes exit 1 into exit 0, so the binary difference explains the failure.
+The query is marginal even for CI. Its log has Warning 349 at the same range (1608,3-1622,72):
+the unsplit VC fails and F*'s automatic split retry proves it. With the Nix aarch64 binaries
+both the unsplit query and the split retry fail. I did not separate the F* build (OCaml 5.3
+vs 4.14.2) from the Z3 build, because the fix uses CI's pair anyway and another 30-minute
+run would not change it.
+Not a bertie change and not unreproducible CI: STOP/ESCALATION does not apply. Flag for bertie
+(not done here, out of scope): this VC relies on implicit query splitting
+(Warning 349) and is fragile across builds. A robust fix would belong in bertie's source.

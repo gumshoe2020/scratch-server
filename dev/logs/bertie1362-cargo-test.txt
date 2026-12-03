@@ -1,0 +1,885 @@
+warning: unused import: `self::spec::*`
+ --> crates/transport-core/src/lib.rs:3:9
+  |
+3 | pub use self::spec::*;
+  |         ^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `self::spec::*`
+ --> crates/transport-core/src/aead.rs:3:9
+  |
+3 | pub use self::spec::*;
+  |         ^^^^^^^^^^^^^
+
+warning: unused import: `self::spec::*`
+ --> crates/transport-core/src/record.rs:3:9
+  |
+3 | pub use self::spec::*;
+  |         ^^^^^^^^^^^^^
+
+warning: unused import: `TAG_LEN`
+ --> crates/transport-core/src/record.rs:5:31
+  |
+5 | use crate::aead::{sealed_len, TAG_LEN};
+  |                               ^^^^^^^
+
+warning: unused import: `self::spec::*`
+ --> crates/transport-core/src/app.rs:4:9
+  |
+4 | pub use self::spec::*;
+  |         ^^^^^^^^^^^^^
+
+warning: unused import: `vstd::prelude::*`
+ --> crates/transport-core/src/app.rs:5:5
+  |
+5 | use vstd::prelude::*;
+  |     ^^^^^^^^^^^^^^^^
+
+warning: unused import: `self::spec::*`
+ --> crates/transport-core/src/io.rs:4:9
+  |
+4 | pub use self::spec::*;
+  |         ^^^^^^^^^^^^^
+
+warning: unused import: `self::spec::*`
+ --> crates/transport-core/src/hello.rs:4:9
+  |
+4 | pub use self::spec::*;
+  |         ^^^^^^^^^^^^^
+
+warning: unused import: `self::spec::*`
+ --> crates/transport-core/src/../../http-subset/src/lib.rs:3:9
+  |
+3 | pub use self::spec::*;
+  |         ^^^^^^^^^^^^^
+
+warning: unused import: `self::spec::*`
+ --> crates/http-subset/src/lib.rs:3:9
+  |
+3 | pub use self::spec::*;
+  |         ^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `transport-core` (lib) generated 9 warnings (run `cargo fix --lib -p transport-core` to apply 9 suggestions)
+warning: `http-subset` (lib) generated 1 warning (run `cargo fix --lib -p http-subset` to apply 1 suggestion)
+warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+  --> tests/stage16_admission.rs:37:30
+   |
+37 |         let result = counter.fetch_update(Ordering::Relaxed, Ordering::Relaxed, admit);
+   |                              ^^^^^^^^^^^^
+   |
+   = note: `#[warn(deprecated)]` on by default
+help: replace the use of the deprecated method
+   |
+37 -         let result = counter.fetch_update(Ordering::Relaxed, Ordering::Relaxed, admit);
+37 +         let result = counter.try_update(Ordering::Relaxed, Ordering::Relaxed, admit);
+   |
+
+warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+  --> tests/stage16_admission.rs:41:21
+   |
+41 |             counter.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |n| Some(release(n))).unwrap();
+   |                     ^^^^^^^^^^^^
+   |
+help: replace the use of the deprecated method
+   |
+41 -             counter.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |n| Some(release(n))).unwrap();
+41 +             counter.try_update(Ordering::Relaxed, Ordering::Relaxed, |n| Some(release(n))).unwrap();
+   |
+
+warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+  --> src/main.rs:92:14
+   |
+92 |             .fetch_update(Ordering::Relaxed, Ordering::Relaxed, transport_core::io::admit)
+   |              ^^^^^^^^^^^^
+   |
+   = note: `#[warn(deprecated)]` on by default
+help: replace the use of the deprecated method
+   |
+92 -             .fetch_update(Ordering::Relaxed, Ordering::Relaxed, transport_core::io::admit)
+92 +             .try_update(Ordering::Relaxed, Ordering::Relaxed, transport_core::io::admit)
+   |
+
+warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+   --> src/main.rs:107:28
+    |
+107 |             let _ = active.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |n| {
+    |                            ^^^^^^^^^^^^
+    |
+help: replace the use of the deprecated method
+    |
+107 -             let _ = active.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |n| {
+107 +             let _ = active.try_update(Ordering::Relaxed, Ordering::Relaxed, |n| {
+    |
+
+warning: function `load_config` is never used
+   --> src/tls_test_provider.rs:414:8
+    |
+414 | pub fn load_config(directory: &Path) -> io::Result<Arc<rustls::ServerConfig>> {
+    |        ^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `rustls_server_config` is never used
+   --> src/tls_test_provider.rs:423:8
+    |
+423 | pub fn rustls_server_config(
+    |        ^^^^^^^^^^^^^^^^^^^^
+
+warning: `scratch-server` (test "stage16_admission") generated 2 warnings (run `cargo fix --test "stage16_admission" -p scratch-server` to apply 2 suggestions)
+warning: `scratch-server` (bin "scratch-server") generated 2 warnings (run `cargo fix --bin "scratch-server" -p scratch-server` to apply 2 suggestions)
+warning: `scratch-server` (lib test) generated 2 warnings
+warning: `scratch-server` (bin "scratch-server" test) generated 2 warnings (2 duplicates)
+warning: unused dependency `http-subset`
+  --> Cargo.toml:13:1
+   |
+13 | http-subset = { version = "=0.1.0", path = "crates/http-subset" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `http-subset`
+help: to still use for development builds, move to `dev-dependencies`
+warning: `scratch-server` (manifest) generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running unittests src/lib.rs (target/debug/build/scratch-server/3b9ef0345d55f7c6/out/scratch_server-3b9ef0345d55f7c6)
+
+running 32 tests
+test dispatch_oracle::stage14_compatibility_header_spans_contain_bare_line_breaks ... ok
+test dispatch_oracle::stage14_compatibility_malformed_name_changes_rejection_diagnostic ... ok
+test tls::test_provider::binary_handshake_tests::binary_rustls_handshakes ... ignored
+test policy_tests::diagnostic_classes_and_privacy ... ok
+test tls::test_provider::record_tests::stage15_inner_plaintext_exact_capacity ... ok
+test tls::test_provider::record_tests::stage15_aad_equivalence_80001 ... ok
+test io_tests::stage16_classification_all_error_kinds ... ok
+test io_tests::stage16_deadline_equivalence_100000 ... ok
+test policy_tests::unknown_log_is_bounded_in_every_sliding_minute ... ok
+test tls::test_provider::tests::bertie_healthcheck_closed_port ... ok
+test tls::test_provider::tests::aead_rejects_tampered_record_and_x25519_rejects_low_order ... ok
+test tls::test_provider::tests::bertie_healthcheck_rejects_non_tls_alert_and_bad_framing ... ok
+test dispatch_oracle::stage14_preserved_oracle_sanitizer_and_limiter ... ok
+test tls::test_provider::record_tests::stage15_key_shape_and_offers_equivalence ... ok
+test tls::test_provider::tests::hkdf_rfc5869_case1_and_hash_fork ... ok
+test tls::test_provider::tests::bertie_healthcheck_serverhello ... ok
+test dispatch_oracle::stage14_sanitizer_equivalence_random_names ... ok
+test tls::test_provider::tests::bertie_alert_and_corrupt_record_never_dispatch ... ok
+status=400 reason=grammar
+test dispatch_oracle::stage14_limiter_equivalence_sliding_windows ... ok
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=200 note=unknown_header name=DNT
+status=400 reason=grammar
+status=200 note=unknown_header name=DNT
+status=400 reason=grammar
+status=200 note=unknown_header name=DNT
+status=400 reason=grammar
+status=200 note=unknown_header name=DNT
+status=400 reason=grammar
+status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+status=400 reason=grammar
+status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+status=400 reason=grammar
+status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+status=400 reason=grammar
+status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+status=400 reason=grammar
+status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+status=400 reason=grammar
+status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+status=400 reason=grammar
+status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+status=400 reason=grammar
+status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+status=400 reason=grammar
+status=400 reason=hard_reject name=tE
+status=400 reason=grammar
+status=400 reason=hard_reject name=tE
+status=400 reason=grammar
+status=400 reason=hard_reject name=tE
+status=400 reason=grammar
+test io_tests::stage16_port_exhaustive_and_random ... ok
+status=400 reason=hard_reject name=tE
+status=400 reason=grammar
+status=400 reason=hard_reject name=tRaIlEr
+status=400 reason=unknown_header name=hosts
+status=400 reason=hard_reject name=tRaIlEr
+status=400 reason=grammar
+status=400 reason=hard_reject name=tRaIlEr
+status=400 reason=grammar
+status=400 reason=hard_reject name=tRaIlEr
+status=400 reason=grammar
+status=400 reason=hard_reject name=eXpEcT
+status=400 reason=grammar
+status=400 reason=hard_reject name=eXpEcT
+status=400 reason=grammar
+status=400 reason=hard_reject name=eXpEcT
+status=400 reason=unknown_header name=X-Test
+status=400 reason=hard_reject name=eXpEcT
+status=400 reason=hard_reject name=Content-Length
+status=400 reason=hard_reject name=uPgRaDe
+status=400 reason=hard_reject name=Transfer-Encoding
+status=400 reason=hard_reject name=uPgRaDe
+status=400 reason=slow
+status=400 reason=unknown_header name=Host
+status=400 reason=hard_reject name=uPgRaDe
+status=400 reason=slow
+status=400 reason=grammar
+status=400 reason=hard_reject name=uPgRaDe
+status=400 reason=duplicate name=Host
+status=400 reason=hard_reject name=hTtP2-sEtTiNgS
+status=400 reason=grammar
+status=400 reason=hard_reject name=hTtP2-sEtTiNgS
+status=400 reason=size
+status=400 reason=hard_reject name=hTtP2-sEtTiNgS
+status=400 reason=grammar
+status=400 reason=hard_reject name=hTtP2-sEtTiNgS
+status=400 reason=grammar
+status=400 reason=hard_reject name=pRoXy-cOnNeCtIoN
+status=400 reason=grammar
+status=400 reason=hard_reject name=pRoXy-cOnNeCtIoN
+status=400 reason=grammar
+status=400 reason=hard_reject name=pRoXy-cOnNeCtIoN
+status=400 reason=grammar
+status=400 reason=hard_reject name=pRoXy-cOnNeCtIoN
+status=400 reason=grammar
+status=400 reason=hard_reject name=kEeP-AlIvE
+status=400 reason=grammar
+status=400 reason=hard_reject name=kEeP-AlIvE
+status=400 reason=grammar
+status=400 reason=hard_reject name=kEeP-AlIvE
+status=400 reason=grammar
+status=400 reason=hard_reject name=kEeP-AlIvE
+status=400 reason=grammar
+status=400 reason=guarded name=cOoKiE
+status=400 reason=grammar
+test tls::test_provider::tests::bertie_healthcheck_absolute_timeout ... ok
+status=400 reason=guarded name=cOoKiE
+status=400 reason=grammar
+status=400 reason=guarded name=cOoKiE
+status=400 reason=grammar
+status=400 reason=guarded name=cOoKiE
+status=400 reason=grammar
+status=400 reason=guarded name=aUtHoRiZaTiOn
+status=400 reason=grammar
+status=400 reason=guarded name=aUtHoRiZaTiOn
+status=400 reason=grammar
+status=400 reason=guarded name=aUtHoRiZaTiOn
+status=400 reason=grammar
+status=400 reason=guarded name=aUtHoRiZaTiOn
+status=400 reason=grammar
+status=400 reason=guarded name=pRoXy-aUtHoRiZaTiOn
+status=400 reason=grammar
+status=400 reason=guarded name=pRoXy-aUtHoRiZaTiOn
+status=400 reason=grammar
+status=400 reason=guarded name=pRoXy-aUtHoRiZaTiOn
+status=400 reason=grammar
+status=400 reason=guarded name=pRoXy-aUtHoRiZaTiOn
+status=400 reason=grammar
+status=400 reason=guarded name=rAnGe
+status=400 reason=grammar
+status=400 reason=guarded name=rAnGe
+status=400 reason=grammar
+test dispatch_oracle::stage14_header_and_diagnostic_equivalence_100000_blocks ... ok
+status=400 reason=guarded name=rAnGe
+status=400 reason=grammar
+status=400 reason=guarded name=rAnGe
+status=400 reason=grammar
+status=400 reason=guarded name=iF-RaNgE
+status=400 reason=grammar
+status=400 reason=guarded name=iF-RaNgE
+test tls::test_provider::tests::tls_routes_and_safari ... ok
+status=400 reason=grammar
+status=400 reason=guarded name=iF-RaNgE
+status=400 reason=grammar
+status=400 reason=guarded name=iF-RaNgE
+status=400 reason=grammar
+status=400 reason=guarded name=iF-MaTcH
+status=400 reason=grammar
+status=400 reason=guarded name=iF-MaTcH
+status=400 reason=unknown_header name=Accept-Languages
+status=400 reason=guarded name=iF-MaTcH
+status=400 reason=unknown_header name=Refere
+status=400 reason=guarded name=iF-MaTcH
+status=400 reason=unknown_header name=Sec-Fetch-Destination
+status=400 reason=guarded name=iF-NoNe-mAtCh
+status=400 reason=unknown_header name=Sec-Fetch-
+status=400 reason=guarded name=iF-NoNe-mAtCh
+status=400 reason=unknown_header name=Sec-Fetch-Users
+status=400 reason=guarded name=iF-NoNe-mAtCh
+status=400 reason=unknown_header name=Sec-Fetch-Use
+status=400 reason=guarded name=iF-NoNe-mAtCh
+status=400 reason=unknown_header name=sec-ch-ua-mobil
+status=400 reason=guarded name=iF-MoDiFiEd-sInCe
+status=400 reason=unknown_header name=Pragmas
+status=400 reason=guarded name=iF-MoDiFiEd-sInCe
+status=400 reason=unknown_header name=Pragm
+status=400 reason=guarded name=iF-MoDiFiEd-sInCe
+status=400 reason=hard_reject name=content-length
+status=400 reason=guarded name=iF-MoDiFiEd-sInCe
+status=400 reason=hard_reject name=TRANSFER-ENCODING
+status=400 reason=guarded name=iF-UnMoDiFiEd-sInCe
+status=400 reason=guarded name=cOoKiE
+test tls::test_provider::tests::malformed_tls_never_dispatches ... ok
+status=400 reason=guarded name=iF-UnMoDiFiEd-sInCe
+status=400 reason=guarded name=iF-UnMoDiFiEd-sInCe
+status=400 reason=guarded name=iF-UnMoDiFiEd-sInCe
+status=400 reason=guarded name=fOrWaRdEd
+status=400 reason=guarded name=fOrWaRdEd
+status=400 reason=guarded name=fOrWaRdEd
+status=400 reason=guarded name=fOrWaRdEd
+status=400 reason=guarded name=x-fOrWaRdEd-fOr
+status=400 reason=guarded name=x-fOrWaRdEd-fOr
+status=400 reason=guarded name=x-fOrWaRdEd-fOr
+status=400 reason=guarded name=x-fOrWaRdEd-fOr
+status=400 reason=guarded name=x-fOrWaRdEd-hOsT
+status=400 reason=guarded name=x-fOrWaRdEd-hOsT
+status=400 reason=guarded name=x-fOrWaRdEd-hOsT
+status=400 reason=guarded name=x-fOrWaRdEd-hOsT
+status=400 reason=guarded name=x-fOrWaRdEd-pRoTo
+status=400 reason=guarded name=x-fOrWaRdEd-pRoTo
+status=400 reason=guarded name=x-fOrWaRdEd-pRoTo
+status=400 reason=guarded name=x-fOrWaRdEd-pRoTo
+status=400 reason=guarded name=x-rEaL-Ip
+status=400 reason=guarded name=x-rEaL-Ip
+status=400 reason=guarded name=x-rEaL-Ip
+status=400 reason=guarded name=x-rEaL-Ip
+status=400 reason=guarded name=vIa
+status=400 reason=guarded name=vIa
+status=400 reason=guarded name=vIa
+status=400 reason=guarded name=vIa
+status=400 reason=guarded name=mAx-fOrWaRdS
+status=400 reason=guarded name=mAx-fOrWaRdS
+status=400 reason=guarded name=mAx-fOrWaRdS
+status=400 reason=guarded name=mAx-fOrWaRdS
+status=400 reason=unknown_header name=DNT
+test tls::test_provider::tests::default_policy_browser_fixtures_and_sensitive_names ... ok
+test tls::test_provider::record_tests::stage15_unpad_equivalence_100000 ... ok
+status=400 reason=unknown_header name=Pragmas
+status=400 reason=unknown_header name=Pragmas
+status=400 reason=unknown_header name=Pragmas
+status=400 reason=unknown_header name=Pragmas
+status=400 reason=unknown_header name=Pragm
+status=400 reason=unknown_header name=Pragm
+status=400 reason=unknown_header name=Pragm
+status=400 reason=unknown_header name=Pragm
+status=400 reason=slow
+status=400 reason=slow
+status=400 reason=too_many_headers
+status=400 reason=too_many_headers
+status=400 reason=too_many_headers
+status=400 reason=too_many_headers
+test tls::test_provider::tests::tls_case_and_count_boundaries ... ok
+closed reason=idle
+closed reason=idle
+closed reason=idle
+test tls::test_provider::tests::idle_and_partial_deadlines_tcp_and_tls ... ok
+test tls::test_provider::record_tests::stage15_inner_and_length_equivalence ... ok
+test tls::test_provider::tests::idle_handshake_budget_is_absolute ... ok
+closed reason=idle
+closed reason=idle
+test tls::test_provider::tests::stage16_request_deadlines_plain_and_tls ... ok
+test tls::test_provider::tests::bertie_signatures_are_canonical ... ok
+
+test result: ok. 31 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 40.92s
+
+     Running unittests src/main.rs (target/debug/build/scratch-server/2f8f7ceb12107f72/out/scratch_server-2f8f7ceb12107f72)
+
+running 1 test
+test io_tests::stage16_port_unset_non_utf8_and_error ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/boundary.rs (target/debug/build/scratch-server/56d55dc372e01e54/out/boundary-56d55dc372e01e54)
+
+running 7 tests
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=unknown_header name=Accept-Languages
+status=400 reason=unknown_header name=Accept-Languages
+status=400 reason=unknown_header name=Accept-Languages
+status=400 reason=unknown_header name=Accept-Languages
+status=400 reason=unknown_header name=Refere
+status=400 reason=unknown_header name=Refere
+status=400 reason=unknown_header name=Refere
+status=400 reason=unknown_header name=Refere
+status=400 reason=guarded name=Cookie
+status=400 reason=guarded name=Cookie
+status=400 reason=guarded name=Cookie
+status=400 reason=guarded name=Cookie
+test coalesced_body_and_pipeline_rejected ... status=400 reason=unknown_header name=Sec-Fetch-Destination
+ok
+status=400 reason=unknown_header name=Sec-Fetch-Destination
+status=400 reason=unknown_header name=Sec-Fetch-Destination
+status=400 reason=unknown_header name=Sec-Fetch-Destination
+status=400 reason=unknown_header name=Sec-Fetch-
+status=400 reason=unknown_header name=Sec-Fetch-
+status=400 reason=unknown_header name=Sec-Fetch-
+status=400 reason=unknown_header name=Sec-Fetch-
+status=400 reason=unknown_header name=Sec-Fetch-Users
+status=400 reason=unknown_header name=Sec-Fetch-Users
+status=400 reason=unknown_header name=Sec-Fetch-Users
+status=400 reason=unknown_header name=Sec-Fetch-Users
+status=400 reason=unknown_header name=Sec-Fetch-Use
+status=400 reason=unknown_header name=Sec-Fetch-Use
+status=400 reason=unknown_header name=Sec-Fetch-Use
+status=400 reason=unknown_header name=Sec-Fetch-Use
+status=400 reason=unknown_header name=sec-ch-ua-mobil
+status=400 reason=unknown_header name=sec-ch-ua-mobil
+status=400 reason=unknown_header name=sec-ch-ua-mobil
+status=400 reason=unknown_header name=sec-ch-ua-mobil
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+test tcp_routes_work ... ok
+status=400 reason=grammar
+test valid_requests_survive_fragmentation ... ok
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+test captured_safari_requests ... ok
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=unknown_header name=hosts
+status=400 reason=unknown_header name=hosts
+status=400 reason=grammar
+status=400 reason=unknown_header name=hosts
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=unknown_header name=X-Test
+status=400 reason=unknown_header name=X-Test
+status=400 reason=unknown_header name=X-Test
+status=400 reason=hard_reject name=Content-Length
+status=400 reason=hard_reject name=Content-Length
+status=400 reason=hard_reject name=Content-Length
+status=400 reason=hard_reject name=Transfer-Encoding
+status=400 reason=hard_reject name=Transfer-Encoding
+status=400 reason=hard_reject name=Transfer-Encoding
+status=400 reason=unknown_header name=Host
+status=400 reason=unknown_header name=Host
+status=400 reason=unknown_header name=Host
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=duplicate name=Host
+status=400 reason=duplicate name=Host
+status=400 reason=duplicate name=Host
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=too_many_headers
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=hard_reject name=content-length
+status=400 reason=hard_reject name=content-length
+status=400 reason=hard_reject name=content-length
+status=400 reason=hard_reject name=content-length
+status=400 reason=hard_reject name=CONTENT-LENGTH
+status=400 reason=hard_reject name=CONTENT-LENGTH
+status=400 reason=hard_reject name=CONTENT-LENGTH
+status=400 reason=hard_reject name=CONTENT-LENGTH
+status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+status=400 reason=hard_reject name=cOnTeNt-lEnGtH
+status=400 reason=hard_reject name=transfer-encoding
+status=400 reason=hard_reject name=transfer-encoding
+status=400 reason=hard_reject name=transfer-encoding
+status=400 reason=hard_reject name=transfer-encoding
+status=400 reason=hard_reject name=TRANSFER-ENCODING
+status=400 reason=hard_reject name=TRANSFER-ENCODING
+status=400 reason=hard_reject name=TRANSFER-ENCODING
+status=400 reason=hard_reject name=TRANSFER-ENCODING
+status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+status=400 reason=hard_reject name=tRaNsFeR-EnCoDiNg
+status=400 reason=guarded name=cookie
+status=400 reason=guarded name=cookie
+status=400 reason=guarded name=cookie
+status=400 reason=guarded name=cookie
+status=400 reason=guarded name=COOKIE
+status=400 reason=guarded name=COOKIE
+status=400 reason=guarded name=COOKIE
+status=400 reason=too_many_headers
+status=400 reason=guarded name=COOKIE
+status=400 reason=guarded name=cOoKiE
+status=400 reason=guarded name=cOoKiE
+status=400 reason=guarded name=cOoKiE
+status=400 reason=guarded name=cOoKiE
+status=400 reason=unknown_header name=sec-fetch-users
+status=400 reason=unknown_header name=sec-fetch-users
+status=400 reason=unknown_header name=sec-fetch-users
+status=400 reason=too_many_headers
+status=400 reason=unknown_header name=sec-fetch-users
+status=400 reason=unknown_header name=SEC-FETCH-USERS
+status=400 reason=too_many_headers
+status=400 reason=unknown_header name=SEC-FETCH-USERS
+status=400 reason=unknown_header name=SEC-FETCH-USERS
+status=400 reason=unknown_header name=SEC-FETCH-USERS
+status=400 reason=unknown_header name=sEc-fEtCh-uSeRs
+test case_insensitive_names_and_header_count ... ok
+status=400 reason=unknown_header name=sEc-fEtCh-uSeRs
+status=400 reason=unknown_header name=sEc-fEtCh-uSeRs
+status=400 reason=unknown_header name=sEc-fEtCh-uSeRs
+status=400 reason=unknown_header name=sec-fetch-
+status=400 reason=unknown_header name=sec-fetch-
+status=400 reason=unknown_header name=sec-fetch-
+status=400 reason=unknown_header name=sec-fetch-
+status=400 reason=unknown_header name=SEC-FETCH-
+status=400 reason=unknown_header name=SEC-FETCH-
+status=400 reason=unknown_header name=SEC-FETCH-
+status=400 reason=unknown_header name=SEC-FETCH-
+status=400 reason=unknown_header name=sEc-fEtCh-
+status=400 reason=unknown_header name=sEc-fEtCh-
+status=400 reason=unknown_header name=sEc-fEtCh-
+status=400 reason=unknown_header name=sEc-fEtCh-
+status=400 reason=unknown_header name=sec-ch-ua-mobil
+status=400 reason=unknown_header name=sec-ch-ua-mobil
+status=400 reason=unknown_header name=sec-ch-ua-mobil
+status=400 reason=unknown_header name=sec-ch-ua-mobil
+status=400 reason=unknown_header name=SEC-CH-UA-MOBIL
+status=400 reason=unknown_header name=SEC-CH-UA-MOBIL
+status=400 reason=unknown_header name=SEC-CH-UA-MOBIL
+status=400 reason=unknown_header name=SEC-CH-UA-MOBIL
+status=400 reason=unknown_header name=sEc-cH-Ua-mObIl
+status=400 reason=unknown_header name=sEc-cH-Ua-mObIl
+status=400 reason=unknown_header name=sEc-cH-Ua-mObIl
+status=400 reason=unknown_header name=sEc-cH-Ua-mObIl
+status=400 reason=unknown_header name=pragmas
+status=400 reason=unknown_header name=pragmas
+status=400 reason=unknown_header name=pragmas
+status=400 reason=unknown_header name=pragmas
+status=400 reason=unknown_header name=PRAGMAS
+status=400 reason=unknown_header name=PRAGMAS
+status=400 reason=unknown_header name=PRAGMAS
+status=400 reason=unknown_header name=PRAGMAS
+status=400 reason=unknown_header name=pRaGmAs
+status=400 reason=unknown_header name=pRaGmAs
+status=400 reason=unknown_header name=pRaGmAs
+status=400 reason=unknown_header name=pRaGmAs
+status=400 reason=unknown_header name=pragm
+status=400 reason=unknown_header name=pragm
+status=400 reason=unknown_header name=pragm
+status=400 reason=unknown_header name=pragm
+status=400 reason=unknown_header name=PRAGM
+status=400 reason=unknown_header name=PRAGM
+status=400 reason=unknown_header name=PRAGM
+status=400 reason=unknown_header name=PRAGM
+status=400 reason=unknown_header name=pRaGm
+status=400 reason=unknown_header name=pRaGm
+status=400 reason=unknown_header name=pRaGm
+status=400 reason=unknown_header name=pRaGm
+test whitelist_rejection_boundaries ... ok
+status=400 reason=size
+status=400 reason=size
+status=400 reason=size
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+test corpus_never_reaches_handler ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/differential.rs (target/debug/build/scratch-server/177d49e898c5932f/out/differential-177d49e898c5932f)
+
+running 4 tests
+test duplicates_reject_for_every_policy ... ok
+test grammar_boundaries_and_regressions ... ok
+test fifty_thousand_mutated_or_arbitrary ... ok
+test fifty_thousand_inside_subset ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 32.47s
+
+     Running tests/dispatch.rs (target/debug/build/scratch-server/283fb8601564d2d1/out/dispatch-283fb8601564d2d1)
+
+running 2 tests
+test plans_never_respond_or_increment_except_as_specified ... ok
+test shell_routes_get_and_head_with_exactly_one_handler_call ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/intent.rs (target/debug/build/scratch-server/36f46715e464c2b1/out/intent-36f46715e464c2b1)
+
+running 3 tests
+test shipped_config_intent ... ok
+test attack_intent ... ok
+test traversal_paths_are_accepted_and_get_404 ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/policy.rs (target/debug/build/scratch-server/d4448e9e3a32d708/out/policy-d4448e9e3a32d708)
+
+running 3 tests
+test defaults_guarded_overrides_token_and_count_boundaries ... ok
+test ten_thousand_generated_configs_cannot_loosen_hard_reject ... ok
+test malformed_configs_fail_before_bind_or_tls_load ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s
+
+     Running tests/stage16_admission.rs (target/debug/build/scratch-server/8554db261f45f223/out/stage16_admission-8554db261f45f223)
+
+running 3 tests
+test stage16_admission_equivalence_0_through_200 ... ok
+test stage16_atomic_admission_and_release ... ok
+test stage16_admission_max_exposes_old_overflow ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/transport.rs (target/debug/build/scratch-server/b06ec3c03813e45e/out/transport-b06ec3c03813e45e)
+
+running 4 tests
+test aead_helpers_match_rustls_and_withhold_failed_plaintext ... ok
+closed reason=idle
+status=400 reason=slow
+status=400 reason=grammar
+status=400 reason=grammar
+status=400 reason=grammar
+test core_classifies_events_and_absorbs_every_terminal_state ... ok
+status=400 reason=size
+test shell_obeys_event_sequences_and_stops_after_terminal_action ... ok
+test response_lengths_head_and_arbitrary_body_cannot_change_headers ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s
+
+   Doc-tests scratch_server
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+exit=0
