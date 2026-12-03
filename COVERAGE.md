@@ -1,12 +1,26 @@
 # scratch-server coverage
 
-Measured with formal-coverage v1.12.4, public kit commit
-`04bfae9bdeef910980313061b8c8b425c1efb563`, using the four complete Verus
+Measured with formal-coverage v1.14.0, public kit commit
+`fa8b82130fe547eac8ca98da2d8b5e156a36b329`, using the four complete Verus
 roots in `verification/verify.sh`. Receipts are caller-supplied source-bound
 execution records, not authenticated attestations. Overlapping roots are unioned.
 Tests are syntactic references, not executed line coverage.
 
 The nightly total proven badge counts scratch-server’s runtime code, its direct and transitive runtime dependencies, and the Rust standard library. The standard library and dependencies without credited proofs count as unverified. Build-only crates (including build scripts and proc macros) and test-only dependencies are excluded. The badge has no ratchet.
+
+## v1.14.0 adoption (from v1.12.4)
+
+First-party coverage did not change: 887 proven, 213 tested and 264
+unverified lines (1,364 total, 65.03% proven). All 115 security runtime units
+kept their classifications, and the ratchet passes against the previous
+baseline.
+
+The nightly total proven badge falls from 2.23% to 0.92% (measured on
+aarch64-linux). v1.14.0 counts the Rust standard library, 342,764 lines,
+as unverified. The previous total left the standard library out, so it
+overstated the proven share. No proofs were removed. The v1.13.2 hax proof-line fix also adds 137 lines to the bertie-tls
+receipt (135 proven, 2 trusted). These lines were already compiled, but the
+receipt had left them out.
 
 ## v1.12.4 adoption (from v1.9.0)
 
