@@ -883,110 +883,110 @@
       "status": "tested"
     },
     {
-      "end_line": 26,
+      "end_line": 25,
       "file": "src/tls.rs",
       "id": "scratch_server::tls::load_config",
       "inline_proof_sloc": 0,
-      "line": 18,
+      "line": 17,
       "sloc": 9,
       "status": "unverified"
     },
     {
-      "end_line": 35,
+      "end_line": 34,
       "file": "src/tls.rs",
       "id": "scratch_server::tls::load_certificate",
       "inline_proof_sloc": 0,
-      "line": 28,
+      "line": 27,
       "sloc": 8,
       "status": "unverified"
     },
     {
-      "end_line": 39,
+      "end_line": 38,
       "file": "src/tls.rs",
       "id": "scratch_server::tls::invalid",
       "inline_proof_sloc": 0,
-      "line": 37,
+      "line": 36,
       "sloc": 3,
       "status": "tested"
     },
     {
-      "end_line": 56,
+      "end_line": 55,
       "file": "src/tls.rs",
       "id": "scratch_server::tls::algorithms",
       "inline_proof_sloc": 0,
-      "line": 41,
+      "line": 40,
       "sloc": 16,
       "status": "unverified"
     },
     {
-      "end_line": 73,
+      "end_line": 72,
       "file": "src/tls.rs",
       "id": "scratch_server::tls::read_record",
       "inline_proof_sloc": 0,
-      "line": 58,
+      "line": 57,
       "sloc": 16,
       "status": "unverified"
     },
     {
-      "end_line": 124,
+      "end_line": 121,
       "file": "src/tls.rs",
       "id": "scratch_server::tls::<S:Read+Write>BertieStream<S>::accept",
       "inline_proof_sloc": 0,
-      "line": 82,
-      "sloc": 42,
+      "line": 81,
+      "sloc": 40,
       "status": "tested"
     },
     {
-      "end_line": 133,
+      "end_line": 130,
       "file": "src/tls.rs",
       "id": "scratch_server::tls::<S:Read+Write>BertieStream<S>::close_notify",
       "inline_proof_sloc": 0,
-      "line": 126,
+      "line": 123,
       "sloc": 8,
       "status": "unverified"
     },
     {
-      "end_line": 159,
+      "end_line": 156,
       "file": "src/tls.rs",
       "id": "scratch_server::tls::<S:Read+Write>ReadforBertieStream<S>::read",
       "inline_proof_sloc": 0,
-      "line": 136,
+      "line": 133,
       "sloc": 24,
+      "status": "tested"
+    },
+    {
+      "end_line": 171,
+      "file": "src/tls.rs",
+      "id": "scratch_server::tls::<S:Read+Write>WriteforBertieStream<S>::write",
+      "inline_proof_sloc": 0,
+      "line": 159,
+      "sloc": 13,
       "status": "tested"
     },
     {
       "end_line": 174,
       "file": "src/tls.rs",
-      "id": "scratch_server::tls::<S:Read+Write>WriteforBertieStream<S>::write",
-      "inline_proof_sloc": 0,
-      "line": 162,
-      "sloc": 13,
-      "status": "tested"
-    },
-    {
-      "end_line": 177,
-      "file": "src/tls.rs",
       "id": "scratch_server::tls::<S:Read+Write>WriteforBertieStream<S>::flush",
       "inline_proof_sloc": 0,
-      "line": 175,
+      "line": 172,
       "sloc": 3,
       "status": "tested"
     },
     {
-      "end_line": 227,
+      "end_line": 224,
       "file": "src/tls.rs",
       "id": "scratch_server::tls::healthcheck",
       "inline_proof_sloc": 0,
-      "line": 199,
+      "line": 196,
       "sloc": 27,
       "status": "tested"
     },
     {
-      "end_line": 246,
+      "end_line": 243,
       "file": "src/tls.rs",
       "id": "scratch_server::tls::healthcheck_read",
       "inline_proof_sloc": 0,
-      "line": 229,
+      "line": 226,
       "sloc": 18,
       "status": "unverified"
     },
@@ -1052,11 +1052,11 @@
     "proven-bounded": 0,
     "proven-extracted": 0,
     "proven-upstream": 0,
-    "tested": 215,
+    "tested": 213,
     "trusted": 0,
     "unverified": 181
   },
-  "tested": 215,
-  "total": 1366,
+  "tested": 213,
+  "total": 1364,
   "unverified": 264
 }

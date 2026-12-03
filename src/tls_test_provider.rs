@@ -320,7 +320,7 @@ impl SignatureVerificationAlgorithm for P256Verify {
             pki_types::InvalidSignature
         })?;
         libcrux_ecdsa::p256::verify(
-            libcrux_sha2::Algorithm::Sha256,
+            libcrux_ecdsa::DigestAlgorithm::Sha256,
             message,
             &signature,
             &public,
@@ -401,7 +401,7 @@ impl Signer for P256Signer {
         let private =
             libcrux_ecdsa::p256::PrivateKey::try_from(self.0.as_slice()).map_err(invalid)?;
         let signature = libcrux_ecdsa::p256::rand::sign(
-            libcrux_sha2::Algorithm::Sha256,
+            libcrux_ecdsa::DigestAlgorithm::Sha256,
             message,
             &private,
             &mut OsRandom,
