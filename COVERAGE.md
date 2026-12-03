@@ -6,7 +6,7 @@ roots in `verification/verify.sh`. Receipts are caller-supplied source-bound
 execution records, not authenticated attestations. Overlapping roots are unioned.
 Tests are syntactic references, not executed line coverage.
 
-The nightly total proven badge measures the proven share of all code compiled into the release binary: scratch-server's own runtime code plus every runtime dependency, direct and transitive (bertie-tls, libcrux, tokio and the rest). Dependencies without credited proofs count as unverified. Not counted: build-time-only crates (build scripts, proc macros), test-only dependencies, and the Rust standard library. The badge has no ratchet.
+The nightly total proven badge counts scratch-server’s runtime code, its direct and transitive runtime dependencies, and the Rust standard library. The standard library and dependencies without credited proofs count as unverified. Build-only crates (including build scripts and proc macros) and test-only dependencies are excluded. The badge has no ratchet.
 
 ## v1.12.4 adoption (from v1.9.0)
 
