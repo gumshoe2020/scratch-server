@@ -1,7 +1,7 @@
 # scratch-server coverage
 
-Measured with formal-coverage v1.14.0, public kit commit
-`fa8b82130fe547eac8ca98da2d8b5e156a36b329`, using the four complete Verus
+Measured with formal-coverage v1.14.1, public kit commit
+`610454605f50c8590091c0d075761af05dc36908`, using the four complete Verus
 roots in `verification/verify.sh`. Receipts are caller-supplied source-bound
 execution records, not authenticated attestations. Overlapping roots are unioned.
 Tests are syntactic references, not executed line coverage.

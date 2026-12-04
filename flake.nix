@@ -1,8 +1,8 @@
 {
   description = "scratch-server: verified HTTP subset in a static shell-free Nix image";
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-  # v1.14.0
-  inputs.formal-coverage.url = "github:gumshoe2020/formal-coverage/fa8b82130fe547eac8ca98da2d8b5e156a36b329";
+  # v1.14.1
+  inputs.formal-coverage.url = "github:gumshoe2020/formal-coverage/610454605f50c8590091c0d075761af05dc36908";
   outputs = { self, nixpkgs, formal-coverage }:
     let
       systems = [ "aarch64-linux" "x86_64-linux" ];

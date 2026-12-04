@@ -56,17 +56,17 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1796313608,
-        "narHash": "sha256-sWxHR9iYO7g0fA5h20rJJ3Wk2rECkuu/kSiQv94WgbU=",
+        "lastModified": 1796333069,
+        "narHash": "sha256-13IT2pktTPoAIMnZcpBHgIyBOJ4vSl1AB6WPYXONWRw=",
         "owner": "gumshoe2020",
         "repo": "formal-coverage",
-        "rev": "fa8b82130fe547eac8ca98da2d8b5e156a36b329",
+        "rev": "610454605f50c8590091c0d075761af05dc36908",
         "type": "github"
       },
       "original": {
         "owner": "gumshoe2020",
         "repo": "formal-coverage",
-        "rev": "fa8b82130fe547eac8ca98da2d8b5e156a36b329",
+        "rev": "610454605f50c8590091c0d075761af05dc36908",
         "type": "github"
       }
     },

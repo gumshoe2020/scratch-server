@@ -106,7 +106,7 @@ proved (47.25%). That percentage describes the older source, not today's server.
 ### Shipped tree coverage
 
 Run `nix build .#coverage` and open `result/report.md` or `result/report.json`.
-The flake pins formal-coverage v1.14.0.
+The flake pins formal-coverage v1.14.1.
 
 The informational Shipped tree counts runtime lines proven in their own package.
 The report credits bertie-tls at the server's locked revision and enabled features.
